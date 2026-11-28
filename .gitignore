@@ -1,0 +1,8 @@
+keys/
+*.jks
+*.keystore
+keystore.properties
+android/build-local/
+ios/build*/
+.DS_Store
+xcuserdata/

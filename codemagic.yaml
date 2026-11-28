@@ -1,0 +1,40 @@
+# Codemagic: builds and tests the iPhone app on a cloud Mac (nothing to download on your computer)
+workflows:
+  ios-simulator-test:
+    name: iOS build + run on simulator
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      xcode: latest
+    scripts:
+      - name: Build for iPhone simulator
+        script: |
+          cd ios
+          xcodebuild -project FasterFollow.xcodeproj -scheme FasterFollow \
+            -sdk iphonesimulator -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tee build.log
+      - name: Build for real iPhone (compile check, unsigned)
+        script: |
+          cd ios
+          xcodebuild -project FasterFollow.xcodeproj -scheme FasterFollow \
+            -sdk iphoneos -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build-device CODE_SIGNING_ALLOWED=NO build | tail -30
+      - name: Launch on simulator and take screenshots
+        script: |
+          cd ios
+          DEV=$(xcrun simctl list devices available | grep -m1 -E 'iPhone 1[5-9]|iPhone 2' | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          xcrun simctl boot "$DEV" || true
+          xcrun simctl bootstatus "$DEV" -b
+          APP=$(find build/Build/Products -name 'FasterFollow.app' -maxdepth 3 | head -1)
+          xcrun simctl install "$DEV" "$APP"
+          xcrun simctl launch "$DEV" com.fasterfollow.app
+          mkdir -p shots
+          sleep 15; xcrun simctl io "$DEV" screenshot shots/1-home.png
+          sleep 10; xcrun simctl io "$DEV" screenshot shots/2-home-loaded.png
+          xcrun simctl spawn "$DEV" log show --last 2m --predicate 'process == "FasterFollow"' --style compact > shots/app-log.txt || true
+          grep -iE 'crash|fatal|terminated' shots/app-log.txt && exit 1 || echo "NO_CRASH"
+    artifacts:
+      - ios/build.log
+      - ios/shots/*
