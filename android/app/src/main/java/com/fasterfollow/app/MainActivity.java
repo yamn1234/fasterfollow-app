@@ -634,8 +634,10 @@ public class MainActivity extends Activity {
         super.onActivityResult(req, res, data);
     }
 
-    /* Android 12 and older (Android 13+ uses the predictive-back callback above) */
+    /* Android 12 and older. Android 13+ uses the OnBackInvokedCallback above (predictive back),
+       so this is never relied on there. */
     @SuppressWarnings("deprecation")
+    @android.annotation.SuppressLint("GestureBackNavigation")
     @Override
     public void onBackPressed() {
         if (popupBox != null) {

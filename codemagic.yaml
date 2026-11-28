@@ -51,29 +51,44 @@ workflows:
     environment:
       java: 17
     scripts:
-      - name: Gradle build (APK + Play bundle)
+      - name: Lint report (all warnings)
         script: |
           cd android
           gradle wrapper --gradle-version 8.14.3 >/dev/null 2>&1 || true
-          chmod +x gradlew || true
-          ./gradlew --no-daemon assembleDebug bundleRelease lint 2>&1 | tail -40
+          chmod +x gradlew
+          ./gradlew --no-daemon -q lintDebug >/dev/null 2>&1; echo "LINT_EXIT=$?"
+          cat app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt 2>/dev/null | grep -E 'Warning|Error' | head -40
+      - name: Gradle build (APK + Play bundle)
+        script: |
+          set -o pipefail
+          cd android
+          ./gradlew --no-daemon assembleDebug bundleRelease 2>&1 | tail -15
           ls -la app/build/outputs/apk/debug app/build/outputs/bundle/release
-      - name: Run on Android emulator and take screenshots
+      - name: Run on Android 16 emulator and take screenshots
         script: |
           set +e
           cd android
-          AVD=$(emulator -list-avds | head -1)
-          echo "AVD=$AVD"
-          if [ -z "$AVD" ]; then echo "NO_EMULATOR_AVAILABLE"; exit 0; fi
-          emulator -avd "$AVD" -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect >/dev/null 2>&1 &
+          SDK=${ANDROID_SDK_ROOT:-$ANDROID_HOME}
+          export PATH="$SDK/emulator:$SDK/platform-tools:$SDK/cmdline-tools/latest/bin:$PATH"
+          IMG=""
+          for v in 36 35; do
+            yes | sdkmanager "system-images;android-$v;google_apis;arm64-v8a" "emulator" >/dev/null 2>&1 && IMG="system-images;android-$v;google_apis;arm64-v8a" && break
+          done
+          echo "IMAGE=$IMG"
+          [ -z "$IMG" ] && { echo "NO_EMULATOR_IMAGE"; exit 0; }
+          echo no | avdmanager create avd -f -n ff -k "$IMG" -d pixel_7 >/dev/null
+          emulator -avd ff -no-window -no-audio -no-boot-anim -no-snapshot >/tmp/emu.log 2>&1 &
           adb wait-for-device
-          for i in $(seq 1 90); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 2; done
+          for i in $(seq 1 120); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 2; done
+          echo "BOOTED sdk=$(adb shell getprop ro.build.version.sdk | tr -d '\r')"
           adb install -r app/build/outputs/apk/debug/app-debug.apk
           adb logcat -c
-          adb shell am start -n com.fasterfollow.app/.MainActivity
-          mkdir -p shots; sleep 30
+          adb shell am start -W -n com.fasterfollow.app/.MainActivity
+          mkdir -p shots; sleep 35
           adb exec-out screencap -p > shots/android-home.png
-          adb logcat -d | grep -E 'AndroidRuntime|FATAL|com.fasterfollow' > shots/android-log.txt
+          adb shell input keyevent KEYCODE_BACK; sleep 3
+          echo "AFTER_BACK_FOCUS=$(adb shell dumpsys window | grep -m1 mCurrentFocus)"
+          adb logcat -d | grep -E 'AndroidRuntime|FATAL|chromium.*(Error|crash)' > shots/android-log.txt
           for f in shots/*.png; do sips -Z 700 -s format jpeg -s formatOptions 55 "$f" --out "${f%.png}.jpg" >/dev/null; echo "IMG_BEGIN $(basename $f) $(base64 -i ${f%.png}.jpg | tr -d '\n') IMG_END"; done
           grep -E 'FATAL EXCEPTION' shots/android-log.txt && exit 1 || echo "NO_CRASH"
     artifacts:
