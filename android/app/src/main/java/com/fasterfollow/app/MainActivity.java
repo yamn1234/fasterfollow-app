@@ -98,11 +98,6 @@ public class MainActivity extends Activity {
                 w.setStatusBarColor(Color.TRANSPARENT);
                 w.setNavigationBarColor(Color.TRANSPARENT);
             }
-            WindowInsetsController c = w.getInsetsController();
-            if (c != null) {
-                c.setSystemBarsAppearance(0, WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
-                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);
-            }
         }
 
         root = new FrameLayout(this);
@@ -138,6 +133,16 @@ public class MainActivity extends Activity {
         root.addView(splash, new FrameLayout.LayoutParams(-1, -1));
 
         setContentView(root);
+
+        if (Build.VERSION.SDK_INT >= 30) {
+            /* light icons on the dark bars; the decor view exists only after setContentView */
+            w.getDecorView();
+            WindowInsetsController c = w.getInsetsController();
+            if (c != null) {
+                c.setSystemBarsAppearance(0, WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
+                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);
+            }
+        }
 
         if (Build.VERSION.SDK_INT >= 33) {
             backCb = new OnBackInvokedCallback() {
