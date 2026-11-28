@@ -30,8 +30,9 @@
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:scheme="https" android:host="fasterfollow.com"/>
-                <data android:scheme="https" android:host="www.fasterfollow.com"/>
+                <data android:scheme="https"/>
+                <data android:host="fasterfollow.com"/>
+                <data android:host="www.fasterfollow.com"/>
             </intent-filter>
         </activity>
     </application>

@@ -248,7 +248,7 @@ public class MainActivity extends Activity {
     }
 
     static boolean isStore(Uri u) {
-        return u != null && "https".equals(u.getScheme()) && u.getHost() != null && hostIs(u.getHost().toLowerCase(), "fasterfollow.com");
+        return u != null && "https".equals(u.getScheme()) && u.getHost() != null && hostIs(u.getHost().toLowerCase(java.util.Locale.ROOT), "fasterfollow.com");
     }
 
     String startUrl(Intent i) {
@@ -297,9 +297,9 @@ public class MainActivity extends Activity {
 
     /** true = handled outside the WebView */
     boolean route(Uri u) {
-        String scheme = u.getScheme() == null ? "" : u.getScheme().toLowerCase();
+        String scheme = u.getScheme() == null ? "" : u.getScheme().toLowerCase(java.util.Locale.ROOT);
         if (scheme.equals("http") || scheme.equals("https")) {
-            String host = u.getHost() == null ? "" : u.getHost().toLowerCase();
+            String host = u.getHost() == null ? "" : u.getHost().toLowerCase(java.util.Locale.ROOT);
             String blocked = blockedSignIn(host, u.getPath() == null ? "" : u.getPath());
             if (blocked != null) {
                 closePopup();
@@ -454,7 +454,7 @@ public class MainActivity extends Activity {
             /* first navigation of a window.open() may skip shouldOverrideUrlLoading */
             if (url != null && !url.startsWith("about:")) {
                 Uri u = Uri.parse(url);
-                if (isStore(u) || blockedSignIn(u.getHost() == null ? "" : u.getHost().toLowerCase(), u.getPath() == null ? "" : u.getPath()) != null) {
+                if (isStore(u) || blockedSignIn(u.getHost() == null ? "" : u.getHost().toLowerCase(java.util.Locale.ROOT), u.getPath() == null ? "" : u.getPath()) != null) {
                     v.stopLoading();
                     decide(v, u);
                 }
