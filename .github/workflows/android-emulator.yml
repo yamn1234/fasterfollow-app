@@ -15,9 +15,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 17 }
+        with:
+          distribution: temurin
+          java-version: 17
       - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: '8.14.3' }
+        with:
+          gradle-version: '8.14.3'
       - name: Build debug APK
         run: cd android && gradle --no-daemon assembleDebug
       - name: Enable KVM
@@ -35,4 +38,6 @@ jobs:
           script: bash .github/run-app.sh ${{ matrix.api }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: android-${{ matrix.api }}-results, path: android/shots }
+        with:
+          name: android-${{ matrix.api }}-results
+          path: android/shots
