@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ['android/**', '.github/workflows/android-emulator.yml']
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   emulator:
     runs-on: ubuntu-latest
@@ -43,3 +45,16 @@ jobs:
         with:
           name: android-${{ matrix.api }}-results
           path: android/shots
+      - name: Save screenshots to the ci-shots branch
+        if: always()
+        run: |
+          mkdir -p /tmp/s && cp android/shots/*.jpg /tmp/s/ 2>/dev/null || true
+          cp android/shots/logcat.txt /tmp/s/logcat-api${{ matrix.api }}.txt 2>/dev/null || true
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          for i in 1 2 3; do
+            git fetch -q origin ci-shots 2>/dev/null && git checkout -q -B ci-shots origin/ci-shots || git checkout -q --orphan ci-shots
+            git rm -rq --cached . >/dev/null 2>&1 || true
+            mkdir -p shots && cp /tmp/s/* shots/ 2>/dev/null || true
+            git add shots && git commit -qm "screens api ${{ matrix.api }} ${{ github.sha }}" && git push -q origin ci-shots && break
+            sleep 5
+          done

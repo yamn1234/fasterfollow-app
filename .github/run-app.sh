@@ -27,8 +27,7 @@ import glob,base64,io,subprocess
 for f in sorted(glob.glob('shots/*.png')):
     out=f[:-4]+'.jpg'
     subprocess.run(['convert',f,'-resize','x700','-quality','55',out],check=False)
-    try: print('IMG_BEGIN',f.split('/')[-1],base64.b64encode(open(out,'rb').read()).decode(),'IMG_END')
-    except Exception as e: print('noimg',e)
+    print('shot', out)
 PY
 if grep -q 'FATAL EXCEPTION' shots/logcat.txt; then echo "APP_CRASHED"; exit 1; fi
 echo "NO_CRASH"
