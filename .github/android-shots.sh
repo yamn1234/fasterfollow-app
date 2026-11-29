@@ -18,8 +18,8 @@ shot() {
 }
 shot 1-home "https://fasterfollow.com/" 45
 shot 2-instagram "https://fasterfollow.com/-/c1248447987" 30
-shot 3-product "https://fasterfollow.com/-/p1993833332" 30
-shot 4-tiktok "https://fasterfollow.com/-/p448533154" 30
-shot 5-cart "https://fasterfollow.com/cart" 25
+shot 3-tiktok "https://fasterfollow.com/-/c1832009303" 30
+shot 4-snapchat "https://fasterfollow.com/-/c754093200" 30
+shot 5-youtube "https://fasterfollow.com/-/c1990276475" 30
 adb logcat -d > out/android/logcat.txt
 grep -c 'FATAL EXCEPTION' out/android/logcat.txt || true
