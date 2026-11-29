@@ -16,10 +16,10 @@ shot() {
   adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1
   adb exec-out screencap -p > "out/android/$1.png"
 }
-shot 1-home "https://fasterfollow.com/" 45
-shot 2-instagram "https://fasterfollow.com/-/c1248447987" 30
-shot 3-tiktok "https://fasterfollow.com/-/c1832009303" 30
-shot 4-snapchat "https://fasterfollow.com/-/c754093200" 30
-shot 5-youtube "https://fasterfollow.com/-/c1990276475" 30
+shot 1-home "https://fasterfollow.com/?currency=SAR" 45
+shot 2-instagram "https://fasterfollow.com/-/c1248447987?currency=SAR" 30
+shot 3-tiktok "https://fasterfollow.com/-/c1832009303?currency=SAR" 30
+shot 4-snapchat "https://fasterfollow.com/-/c754093200?currency=SAR" 30
+shot 5-youtube "https://fasterfollow.com/-/c1990276475?currency=SAR" 30
 adb logcat -d > out/android/logcat.txt
 grep -c 'FATAL EXCEPTION' out/android/logcat.txt || true

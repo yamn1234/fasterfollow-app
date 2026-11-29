@@ -31,11 +31,11 @@ jobs:
           xcrun simctl install "$DEV" "$APP"
           mkdir -p ../out/ios
           shot() { xcrun simctl terminate "$DEV" com.fasterfollow.app >/dev/null 2>&1; xcrun simctl launch "$DEV" com.fasterfollow.app -ffStartURL "$2" >/dev/null; sleep $3; xcrun simctl io "$DEV" screenshot "../out/ios/$1.png"; }
-          shot 1-home "https://fasterfollow.com/" 35
-          shot 2-instagram "https://fasterfollow.com/-/c1248447987" 25
-          shot 3-tiktok "https://fasterfollow.com/-/c1832009303" 25
-          shot 4-snapchat "https://fasterfollow.com/-/c754093200" 25
-          shot 5-youtube "https://fasterfollow.com/-/c1990276475" 25
+          shot 1-home "https://fasterfollow.com/?currency=SAR" 35
+          shot 2-instagram "https://fasterfollow.com/-/c1248447987?currency=SAR" 25
+          shot 3-tiktok "https://fasterfollow.com/-/c1832009303?currency=SAR" 25
+          shot 4-snapchat "https://fasterfollow.com/-/c754093200?currency=SAR" 25
+          shot 5-youtube "https://fasterfollow.com/-/c1990276475?currency=SAR" 25
           sips -g pixelWidth -g pixelHeight ../out/ios/*.png | grep pixel | head -4
       - uses: actions/upload-artifact@v4
         with:
