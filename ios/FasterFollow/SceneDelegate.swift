@@ -12,6 +12,12 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         if let url = connectionOptions.userActivities.first?.webpageURL ?? connectionOptions.urlContexts.first?.url {
             vc.initialURL = WebViewController.storeURL(from: url)
         }
+        // Store screenshots / QA: open a given store page at launch (store pages only)
+        let args = ProcessInfo.processInfo.arguments
+        if let i = args.firstIndex(of: "-ffStartURL"), i + 1 < args.count,
+           let url = URL(string: args[i + 1]), let target = WebViewController.storeURL(from: url) {
+            vc.initialURL = target
+        }
         let w = UIWindow(windowScene: windowScene)
         w.backgroundColor = WebViewController.background
         w.rootViewController = vc
