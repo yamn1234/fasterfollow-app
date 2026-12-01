@@ -4,12 +4,12 @@
     "kind" : "MAESTRO_LOG",
     "format" : "TXT",
     "relativePath" : "logs/maestro.log",
-    "sizeBytes" : 8357
+    "sizeBytes" : 41523
   }, {
     "kind" : "TAKE_SCREENSHOT",
     "format" : "PNG",
     "relativePath" : "takeScreenshot",
-    "count" : 2
+    "count" : 10
   }, {
     "kind" : "SCREEN_HIERARCHY",
     "format" : "JSON",
@@ -24,12 +24,12 @@
     "kind" : "COMMAND_METADATA",
     "format" : "JSON",
     "relativePath" : "commands.json",
-    "sizeBytes" : 9329
+    "sizeBytes" : 35241
   }, {
     "kind" : "DEVICE_LOG",
     "format" : "TXT",
     "relativePath" : "logs/device-logcat.txt",
-    "sizeBytes" : 7965443,
+    "sizeBytes" : 2147743,
     "metadata" : {
       "source" : "emulator"
     }
