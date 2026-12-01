@@ -120,7 +120,7 @@ export function ProductTile({ p, width }: { p: P; width: number }) {
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={p.name}
+      accessibilityLabel={`${p.name}، ${pr.from ? 'يبدأ من ' : ''}${price(pr.now)}`}
       onPress={() => router.push({ pathname: '/product/[id]', params: { id: String(p.id), name: p.name } })}
       style={({ pressed }) => ({ width, backgroundColor: c.card, borderRadius: 18, overflow: 'hidden', borderWidth: StyleSheet.hairlineWidth, borderColor: c.border, opacity: pressed ? 0.9 : 1 })}
     >
