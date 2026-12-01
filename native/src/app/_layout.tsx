@@ -30,6 +30,7 @@ function Root() {
         <Stack.Screen name="category/[id]" options={{ title: '' }} />
         <Stack.Screen name="search" options={{ title: 'البحث' }} />
         <Stack.Screen name="login" options={{ title: 'تسجيل الدخول', presentation: 'modal' }} />
+        <Stack.Screen name="web-login" options={{ title: 'الدخول برقم الجوال', presentation: 'modal' }} />
         <Stack.Screen name="checkout" options={{ title: 'الدفع', presentation: 'fullScreenModal', gestureEnabled: false }} />
         <Stack.Screen name="orders/index" options={{ title: 'طلباتي' }} />
         <Stack.Screen name="orders/[id]" options={{ title: 'تفاصيل الطلب' }} />

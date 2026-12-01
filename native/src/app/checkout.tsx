@@ -1,4 +1,5 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import * as api from '../lib/api';
 import { ActivityIndicator, Alert, Linking, Pressable, View } from 'react-native';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { WebView, WebViewNavigation } from 'react-native-webview';
@@ -24,7 +25,8 @@ function isDone(url: string) {
 export default function Checkout() {
   const { url } = useLocalSearchParams<{ url: string }>();
   const { c } = useTheme();
-  const { reset } = useCart();
+  const { reset, cartId, reload } = useCart();
+
   const [loading, setLoading] = useState(true);
   const done = useRef(false);
 
@@ -37,6 +39,19 @@ export default function Checkout() {
     router.push('/orders');
     Alert.alert('شكراً لطلبك', 'وصلنا طلبك وتقدر تتابعه من «طلباتي».');
   };
+
+  // Leaving the payment page: if Salla already turned the cart into an order, empty ours too
+  // (otherwise the app would rebuild the paid items into a new cart).
+  useEffect(() => {
+    const id = cartId;
+    return () => {
+      if (!id || done.current) return;
+      api
+        .cartStatus(id)
+        .then((s) => (s && s.active === false ? reset() : reload()))
+        .catch((e: any) => (e?.status === 404 || e?.status === 410 ? reset() : undefined));
+    };
+  }, [cartId, reset, reload]);
 
   const onNav = (n: WebViewNavigation) => {
     if (isDone(n.url)) finish();

@@ -83,6 +83,18 @@ appId: com.fasterfollow.app
 - takeScreenshot: shots/07-login
 - tapOn: "رقم الجوال"
 - takeScreenshot: shots/08-login-mobile
+- tapOn:
+    id: "login-mobile-web"
+- extendedWaitUntil:
+    visible: ".*(رقم الجوال|البريد الإلكتروني|تسجيل الدخول|Phone|Email).*"
+    timeout: 45000
+    optional: true
+- swipe:
+    direction: UP
+    duration: 400
+    optional: true
+- waitForAnimationToEnd
+- takeScreenshot: shots/08b-web-login
 # 6) Account
 - stopApp
 - launchApp

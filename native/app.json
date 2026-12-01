@@ -3,14 +3,14 @@
     "name": "فاستر فولو",
     "slug": "fasterfollow",
     "scheme": "fasterfollow",
-    "version": "3.0.2",
+    "version": "3.0.3",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#0D1426",
     "ios": {
       "bundleIdentifier": "com.fasterfollow.app",
-      "buildNumber": "5",
+      "buildNumber": "6",
       "supportsTablet": false,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
@@ -33,7 +33,7 @@
     },
     "android": {
       "package": "com.fasterfollow.app",
-      "versionCode": 6,
+      "versionCode": 7,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundColor": "#0D1426",

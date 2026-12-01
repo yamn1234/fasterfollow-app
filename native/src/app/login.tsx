@@ -15,7 +15,7 @@ export default function Login() {
   const { signIn } = useAuth();
   const [type, setType] = useState<api.LoginType>('email');
   const [email, setEmail] = useState('');
-  const [phone, setPhone] = useState('');
+  const [phone] = useState('');
   const [code, setCode] = useState('');
   const [first, setFirst] = useState('');
   const [last, setLast] = useState('');
@@ -126,21 +126,18 @@ export default function Login() {
               ))}
             </View>
             {type === 'email' ? (
-              <TextInput value={email} onChangeText={setEmail} placeholder="name@example.com" placeholderTextColor={c.muted} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} autoComplete="email" textContentType="emailAddress" style={[input, { textAlign: 'left' }]} />
+              <>
+                <TextInput value={email} onChangeText={setEmail} placeholder="name@example.com" placeholderTextColor={c.muted} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} autoComplete="email" textContentType="emailAddress" style={[input, { textAlign: 'left' }]} />
+                <Button title="أرسل رمز التحقق" onPress={send} loading={busy} />
+              </>
             ) : (
-              <View style={{ flexDirection: 'row-reverse', gap: 8 }}>
-                <View style={[input, { justifyContent: 'center', paddingHorizontal: 12 }]}>
-                  <T w="bold">+966</T>
-                </View>
-                <TextInput value={phone} onChangeText={setPhone} placeholder="5xxxxxxxx" placeholderTextColor={c.muted} keyboardType="phone-pad" autoComplete="tel" textContentType="telephoneNumber" style={[input, { flex: 1, textAlign: 'left' }]} />
-              </View>
+              <>
+                <T color={c.muted} style={{ textAlign: 'center' }}>
+                  الدخول بالجوال يتم من نافذة سلة الآمنة نفسها اللي في الموقع، ويوصلك الرمز برسالة SMS.
+                </T>
+                <Button testID="login-mobile-web" title="الدخول برقم الجوال" icon="phone-portrait" onPress={() => router.replace('/web-login')} />
+              </>
             )}
-            {type === 'mobile' ? (
-              <T size={12} color={c.muted}>
-                رسالة الرمز توصل للأرقام السعودية وأنت داخل السعودية فقط. لو أنت مسافر أو رقمك من دولة ثانية، ادخل بالبريد الإلكتروني.
-              </T>
-            ) : null}
-            <Button title="أرسل رمز التحقق" onPress={send} loading={busy} />
           </>
         ) : step === 'code' ? (
           <>
