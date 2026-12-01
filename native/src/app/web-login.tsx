@@ -12,6 +12,7 @@ import { T } from '../components/ui';
  */
 const BRIDGE = `(function(){
   var sent=false, opened=0;
+  setTimeout(function(){try{window.ReactNativeWebView.postMessage(JSON.stringify({diag:[innerWidth,innerHeight,document.body?document.body.innerText.length:-1,!!window.salla, window.salla&&salla.config?salla.config.isGuest():null, !!document.querySelector('salla-login-modal')]}))}catch(e){}},5000);
   function tick(){
     try{
       if(window.salla && salla.storage && salla.config){
@@ -37,7 +38,9 @@ export default function WebLogin() {
   const onMessage = async (e: WebViewMessageEvent) => {
     if (done.current) return;
     try {
-      const { token } = JSON.parse(e.nativeEvent.data || '{}');
+      const msg = JSON.parse(e.nativeEvent.data || '{}');
+      if (msg.diag) return console.log('[weblogin] diag', JSON.stringify(msg.diag));
+      const { token } = msg;
       if (typeof token !== 'string' || token.length < 20) return;
       done.current = true;
       await signIn(token);
@@ -72,7 +75,9 @@ export default function WebLogin() {
         domStorageEnabled
         originWhitelist={['https://*']}
         setSupportMultipleWindows={false}
+        androidLayerType="hardware"
         style={{ flex: 1, backgroundColor: c.bg }}
+        containerStyle={{ flex: 1 }}
       />
       {failed ? (
         <View style={{ position: 'absolute', inset: 0, alignItems: 'center', justifyContent: 'center', backgroundColor: c.bg, gap: 14, padding: 24 }}>
