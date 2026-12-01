@@ -1,0 +1,2 @@
+/home/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_133213/flow/takeScreenshot/shots/01-home.png
+/home/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_133213/flow/takeScreenshot/shots/02-category.png
