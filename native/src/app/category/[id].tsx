@@ -93,6 +93,7 @@ export default function CategoryScreen() {
               <Pressable
                 key={s.id}
                 accessibilityRole="button"
+                accessibilityLabel={s.name}
                 onPress={() => router.push({ pathname: '/category/[id]', params: { id: String(s.id_), name: s.name } })}
                 style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderTopWidth: i ? 1 : 0, borderTopColor: c.border, backgroundColor: pressed ? c.card2 : 'transparent' })}
               >

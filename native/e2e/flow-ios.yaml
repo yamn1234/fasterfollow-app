@@ -24,7 +24,7 @@ appId: com.fasterfollow.app
 - tapOn:
     id: "tab-services"
 - extendedWaitUntil:
-    visible: "خدمات انستقرام"
+    visible: ".*خدمات انستقرام.*"
     timeout: 30000
 - takeScreenshot: shots/03-services
 # 4) Product -> choose package + link -> add to cart

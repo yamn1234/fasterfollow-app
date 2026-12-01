@@ -75,6 +75,7 @@ export default function Categories() {
               <View style={{ backgroundColor: c.card, borderRadius: 16, borderWidth: 1, borderColor: c.border, overflow: 'hidden' }}>
                 <Pressable
                   accessibilityRole="button"
+                  accessibilityLabel={item.name}
                   onPress={() => (subs.length ? setOpen(isOpen ? null : item.id) : go(item))}
                   style={{ flexDirection: 'row', alignItems: 'center', padding: 16, gap: 12 }}
                 >
