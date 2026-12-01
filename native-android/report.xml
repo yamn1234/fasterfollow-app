@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <testsuites>
-  <testsuite name="Test Suite" device="test" tests="1" failures="1" time="175.332" timestamp="2026-12-01T18:19:31">
-    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="175.281" timestamp="2026-12-01T18:19:31" status="ERROR">
-      <failure>maestro.android.DeviceServerDiedException: Device server died during 'viewHierarchy' on emulator-5554 (81489ms since last byte, connection age 178929ms): StatusRuntimeException: UNAVAILABLE
+  <testsuite name="Test Suite" device="test" tests="1" failures="1" time="192.904" timestamp="2026-12-01T19:28:41">
+    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="192.868" timestamp="2026-12-01T19:28:41" status="ERROR">
+      <failure>maestro.android.DeviceServerDiedException: Device server died during 'viewHierarchy' on emulator-5554 (93678ms since last byte, connection age 196392ms): StatusRuntimeException: UNAVAILABLE
 	at maestro.android.AndroidDeviceConnection.onGrpcDeath(AndroidDeviceConnection.kt:319)
 	at maestro.android.AndroidDeviceConnection.mapTransport(AndroidDeviceConnection.kt:306)
 	at maestro.android.AndroidDeviceConnection.execute(AndroidDeviceConnection.kt:122)
