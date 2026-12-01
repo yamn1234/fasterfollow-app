@@ -4,12 +4,12 @@
     "kind" : "MAESTRO_LOG",
     "format" : "TXT",
     "relativePath" : "logs/maestro.log",
-    "sizeBytes" : 32330
+    "sizeBytes" : 14492
   }, {
     "kind" : "TAKE_SCREENSHOT",
     "format" : "PNG",
     "relativePath" : "takeScreenshot",
-    "count" : 6
+    "count" : 3
   }, {
     "kind" : "SCREEN_HIERARCHY",
     "format" : "JSON",
@@ -24,12 +24,12 @@
     "kind" : "COMMAND_METADATA",
     "format" : "JSON",
     "relativePath" : "commands.json",
-    "sizeBytes" : 33959
+    "sizeBytes" : 20593
   }, {
     "kind" : "DEVICE_LOG",
     "format" : "TXT",
     "relativePath" : "logs/device-simulator.log",
-    "sizeBytes" : 108056596,
+    "sizeBytes" : 112311700,
     "metadata" : {
       "source" : "simulator"
     }
@@ -37,7 +37,7 @@
     "kind" : "DEVICE_LOG",
     "format" : "TXT",
     "relativePath" : "logs/device-xctest.log",
-    "sizeBytes" : 647605,
+    "sizeBytes" : 618847,
     "metadata" : {
       "source" : "xctest"
     }

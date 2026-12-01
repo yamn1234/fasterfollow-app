@@ -193,8 +193,8 @@
                                                 },
                                                 "children" : [ {
                                                   "attributes" : {
-                                                    "accessibilityText" : "السلة",
-                                                    "bounds" : "[16,70][424,115]",
+                                                    "accessibilityText" : "الخدمات",
+                                                    "bounds" : "[334,70][424,115]",
                                                     "enabled" : "true",
                                                     "focused" : "false",
                                                     "selected" : "false",
@@ -202,8 +202,8 @@
                                                   },
                                                   "children" : [ {
                                                     "attributes" : {
-                                                      "accessibilityText" : "السلة",
-                                                      "bounds" : "[16,70][424,115]",
+                                                      "accessibilityText" : "الخدمات",
+                                                      "bounds" : "[334,70][424,115]",
                                                       "enabled" : "true",
                                                       "focused" : "false",
                                                       "selected" : "false",
@@ -214,6 +214,19 @@
                                                     "checked" : false,
                                                     "selected" : false
                                                   } ],
+                                                  "enabled" : true,
+                                                  "focused" : false,
+                                                  "checked" : false,
+                                                  "selected" : false
+                                                }, {
+                                                  "attributes" : {
+                                                    "accessibilityText" : "بحث",
+                                                    "bounds" : "[16,80][40,105]",
+                                                    "enabled" : "true",
+                                                    "focused" : "false",
+                                                    "selected" : "false",
+                                                    "checked" : "false"
+                                                  },
                                                   "enabled" : true,
                                                   "focused" : false,
                                                   "checked" : false,
@@ -236,7 +249,7 @@
                                                     },
                                                     "children" : [ {
                                                       "attributes" : {
-                                                        "bounds" : "[0,127][440,503]",
+                                                        "bounds" : "[0,127][440,3339]",
                                                         "enabled" : "true",
                                                         "focused" : "false",
                                                         "selected" : "false",
@@ -244,7 +257,7 @@
                                                       },
                                                       "children" : [ {
                                                         "attributes" : {
-                                                          "bounds" : "[0,127][440,503]",
+                                                          "bounds" : "[0,127][440,3339]",
                                                           "enabled" : "true",
                                                           "focused" : "false",
                                                           "selected" : "false",
@@ -252,19 +265,7 @@
                                                         },
                                                         "children" : [ {
                                                           "attributes" : {
-                                                            "bounds" : "[16,127][424,223]",
-                                                            "enabled" : "true",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : true,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "bounds" : "[339,139][411,211]",
+                                                            "bounds" : "[16,127][424,201]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -272,7 +273,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "bounds" : "[339,139][411,211]",
+                                                              "accessibilityText" : "خدمات انستقرام",
+                                                              "bounds" : "[17,128][423,200]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -289,8 +291,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "زيادة لايكات تيك توك حقيقيين - تنفيذ فوري",
-                                                            "bounds" : "[28,139][327,165]",
+                                                            "bounds" : "[16,211][424,285]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -298,8 +299,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "accessibilityText" : "زيادة لايكات تيك توك حقيقيين - تنفيذ فوري",
-                                                              "bounds" : "[28,139][327,165]",
+                                                              "accessibilityText" : "خدمات تيك توك",
+                                                              "bounds" : "[17,212][423,284]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -316,8 +317,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "15 ر.س",
-                                                            "bounds" : "[279,171][327,200]",
+                                                            "bounds" : "[16,295][424,369]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -325,8 +325,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "accessibilityText" : "15 ر.س",
-                                                              "bounds" : "[279,171][327,200]",
+                                                              "accessibilityText" : "خدمات سناب شات",
+                                                              "bounds" : "[17,296][423,368]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -343,21 +343,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "",
-                                                            "bounds" : "[118,173][143,198]",
-                                                            "enabled" : "true",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : true,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "accessibilityText" : "1",
-                                                            "bounds" : "[100,171][108,200]",
+                                                            "bounds" : "[16,379][424,453]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -365,8 +351,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "accessibilityText" : "1",
-                                                              "bounds" : "[100,171][108,200]",
+                                                              "accessibilityText" : "خدمات يوتيوب",
+                                                              "bounds" : "[17,380][423,452]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -383,45 +369,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "",
-                                                            "bounds" : "[65,173][90,198]",
-                                                            "enabled" : "false",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : false,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "accessibilityText" : "حذف",
-                                                            "bounds" : "[28,175][49,196]",
-                                                            "enabled" : "true",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : true,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "bounds" : "[16,239][424,304]",
-                                                            "enabled" : "true",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : true,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "bounds" : "[118,250][413,294]",
+                                                            "bounds" : "[16,463][424,537]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -429,8 +377,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "hintText" : "كود الخصم",
-                                                              "bounds" : "[118,250][413,294]",
+                                                              "accessibilityText" : "خدمات تويتر",
+                                                              "bounds" : "[17,464][423,536]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -447,33 +395,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "تطبيق",
-                                                            "bounds" : "[26,250][108,294]",
-                                                            "enabled" : "false",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : false,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "bounds" : "[16,316][424,415]",
-                                                            "enabled" : "true",
-                                                            "focused" : "false",
-                                                            "selected" : "false",
-                                                            "checked" : "false"
-                                                          },
-                                                          "enabled" : true,
-                                                          "focused" : false,
-                                                          "checked" : false,
-                                                          "selected" : false
-                                                        }, {
-                                                          "attributes" : {
-                                                            "accessibilityText" : "الإجمالي",
-                                                            "bounds" : "[344,332][407,368]",
+                                                            "bounds" : "[16,547][424,621]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -481,8 +403,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "accessibilityText" : "الإجمالي",
-                                                              "bounds" : "[344,332][407,368]",
+                                                              "accessibilityText" : "زيادة متابعين جاكو",
+                                                              "bounds" : "[17,548][423,620]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -499,8 +421,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "15 ر.س",
-                                                            "bounds" : "[32,332][93,368]",
+                                                            "bounds" : "[16,631][424,705]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -508,8 +429,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "accessibilityText" : "15 ر.س",
-                                                              "bounds" : "[32,332][93,368]",
+                                                              "accessibilityText" : "فيسبوك",
+                                                              "bounds" : "[17,632][423,704]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -526,8 +447,7 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "الخدمات والأكواد الرقمية غير قابلة للاسترجاع بعد استلامها.",
-                                                            "bounds" : "[32,376][407,398]",
+                                                            "bounds" : "[16,715][424,789]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
@@ -535,8 +455,8 @@
                                                           },
                                                           "children" : [ {
                                                             "attributes" : {
-                                                              "accessibilityText" : "الخدمات والأكواد الرقمية غير قابلة للاسترجاع بعد استلامها.",
-                                                              "bounds" : "[32,376][407,398]",
+                                                              "accessibilityText" : "اشتراكات رقمية",
+                                                              "bounds" : "[17,716][423,788]",
                                                               "enabled" : "true",
                                                               "focused" : "false",
                                                               "selected" : "false",
@@ -553,14 +473,52 @@
                                                           "selected" : false
                                                         }, {
                                                           "attributes" : {
-                                                            "accessibilityText" : "إتمام الطلب, ",
-                                                            "resource-id" : "checkout-btn",
-                                                            "bounds" : "[16,427][424,479]",
+                                                            "bounds" : "[16,799][424,873]",
                                                             "enabled" : "true",
                                                             "focused" : "false",
                                                             "selected" : "false",
                                                             "checked" : "false"
                                                           },
+                                                          "children" : [ {
+                                                            "attributes" : {
+                                                              "accessibilityText" : "شراء تعليقات تيك توك خليجية",
+                                                              "bounds" : "[17,800][423,872]",
+                                                              "enabled" : "true",
+                                                              "focused" : "false",
+                                                              "selected" : "false",
+                                                              "checked" : "false"
+                                                            },
+                                                            "enabled" : true,
+                                                            "focused" : false,
+                                                            "checked" : false,
+                                                            "selected" : false
+                                                          } ],
+                                                          "enabled" : true,
+                                                          "focused" : false,
+                                                          "checked" : false,
+                                                          "selected" : false
+                                                        }, {
+                                                          "attributes" : {
+                                                            "bounds" : "[16,883][424,957]",
+                                                            "enabled" : "true",
+                                                            "focused" : "false",
+                                                            "selected" : "false",
+                                                            "checked" : "false"
+                                                          },
+                                                          "children" : [ {
+                                                            "attributes" : {
+                                                              "accessibilityText" : "تصميم وبرمجة مواقع",
+                                                              "bounds" : "[17,884][423,956]",
+                                                              "enabled" : "true",
+                                                              "focused" : "false",
+                                                              "selected" : "false",
+                                                              "checked" : "false"
+                                                            },
+                                                            "enabled" : true,
+                                                            "focused" : false,
+                                                            "checked" : false,
+                                                            "selected" : false
+                                                          } ],
                                                           "enabled" : true,
                                                           "focused" : false,
                                                           "checked" : false,
@@ -577,7 +535,7 @@
                                                       "selected" : false
                                                     }, {
                                                       "attributes" : {
-                                                        "accessibilityText" : "شريط تمرير رأسي, صفحة واحدة",
+                                                        "accessibilityText" : "شريط تمرير رأسي, ‏5 صفحات",
                                                         "value" : "‏0‎%‎",
                                                         "text" : "‏0‎%‎",
                                                         "bounds" : "[3,127][33,873]",
@@ -588,7 +546,7 @@
                                                       },
                                                       "children" : [ {
                                                         "attributes" : {
-                                                          "bounds" : "[3,499][6,870]",
+                                                          "bounds" : "[3,130][6,764]",
                                                           "enabled" : "true",
                                                           "focused" : "false",
                                                           "selected" : "false",
@@ -616,7 +574,7 @@
                                                       },
                                                       "children" : [ {
                                                         "attributes" : {
-                                                          "bounds" : "[3,867][437,870]",
+                                                          "bounds" : "[6,867][437,870]",
                                                           "enabled" : "true",
                                                           "focused" : "false",
                                                           "selected" : "false",
@@ -633,7 +591,7 @@
                                                       "selected" : false
                                                     }, {
                                                       "attributes" : {
-                                                        "accessibilityText" : "شريط تمرير رأسي, صفحة واحدة",
+                                                        "accessibilityText" : "شريط تمرير رأسي, ‏5 صفحات",
                                                         "value" : "‏0‎%‎",
                                                         "text" : "‏0‎%‎",
                                                         "bounds" : "[3,127][33,873]",
@@ -644,7 +602,7 @@
                                                       },
                                                       "children" : [ {
                                                         "attributes" : {
-                                                          "bounds" : "[3,499][6,870]",
+                                                          "bounds" : "[3,130][6,764]",
                                                           "enabled" : "true",
                                                           "focused" : "false",
                                                           "selected" : "false",
@@ -672,7 +630,7 @@
                                                       },
                                                       "children" : [ {
                                                         "attributes" : {
-                                                          "bounds" : "[3,867][437,870]",
+                                                          "bounds" : "[6,867][437,870]",
                                                           "enabled" : "true",
                                                           "focused" : "false",
                                                           "selected" : "false",
@@ -786,20 +744,6 @@
                                         "bounds" : "[220,873][330,922]",
                                         "enabled" : "true",
                                         "focused" : "false",
-                                        "selected" : "false",
-                                        "checked" : "false"
-                                      },
-                                      "enabled" : true,
-                                      "focused" : false,
-                                      "checked" : false,
-                                      "selected" : false
-                                    }, {
-                                      "attributes" : {
-                                        "accessibilityText" : "السلة, tab, 3 of 4",
-                                        "resource-id" : "tab-cart",
-                                        "bounds" : "[110,873][220,922]",
-                                        "enabled" : "true",
-                                        "focused" : "false",
                                         "selected" : "true",
                                         "checked" : "false"
                                       },
@@ -807,6 +751,20 @@
                                       "focused" : false,
                                       "checked" : false,
                                       "selected" : true
+                                    }, {
+                                      "attributes" : {
+                                        "accessibilityText" : "السلة, tab, 3 of 4",
+                                        "resource-id" : "tab-cart",
+                                        "bounds" : "[110,873][220,922]",
+                                        "enabled" : "true",
+                                        "focused" : "false",
+                                        "selected" : "false",
+                                        "checked" : "false"
+                                      },
+                                      "enabled" : true,
+                                      "focused" : false,
+                                      "checked" : false,
+                                      "selected" : false
                                     }, {
                                       "attributes" : {
                                         "accessibilityText" : "حسابي, tab, 4 of 4",
@@ -989,7 +947,7 @@
           },
           "children" : [ {
             "attributes" : {
-              "accessibilityText" : "8:56 PM",
+              "accessibilityText" : "9:45 PM",
               "bounds" : "[64,22][103,43]",
               "enabled" : "true",
               "focused" : "false",
