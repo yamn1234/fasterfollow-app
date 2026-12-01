@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import * as SecureStore from 'expo-secure-store';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as api from './api';
 
 /* ---------------- auth ---------------- */
@@ -84,6 +85,22 @@ type CartCtx = {
 };
 const Cart = createContext<CartCtx>(null as any);
 
+/* A guest cart lives in the store's web session, which ends when the app is closed.
+   We keep the customer's lines on the device and rebuild the cart when the old one is gone. */
+type Line = { productId: string; qty: number; options: Record<string, string>; itemId?: string };
+const LINES = 'ff_cart_lines';
+async function loadLines(): Promise<Line[]> {
+  try {
+    return JSON.parse((await AsyncStorage.getItem(LINES)) || '[]');
+  } catch {
+    return [];
+  }
+}
+async function saveLines(l: Line[]) {
+  await AsyncStorage.setItem(LINES, JSON.stringify(l)).catch(() => {});
+}
+const sameOpts = (a: Record<string, string>, b: Record<string, string>) => JSON.stringify(Object.entries(a).sort()) === JSON.stringify(Object.entries(b).sort());
+
 export function CartProvider({ children }: { children: React.ReactNode }) {
   const { loggedIn, ready } = useAuth();
   const [cartId, setCartId] = useState<string | null>(null);
@@ -105,24 +122,50 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     return id;
   }, []);
 
-  const reload = useCallback(async () => {
-    if (!idRef.current) {
-      setCart(null);
-      return;
+  const rebuild = useCallback(async (): Promise<api.CartData | null> => {
+    const lines = await loadLines();
+    if (!lines.length) return null;
+    const id = await api.latestCart();
+    await persist(id);
+    const kept: Line[] = [];
+    for (const l of lines) {
+      try {
+        await api.addToCart(id, l.productId, l.qty, l.options);
+        kept.push({ ...l, itemId: undefined });
+      } catch {
+        /* product removed or option changed: drop the line */
+      }
     }
+    const data = await api.getCart(id);
+    // map server item ids back to our lines (same order as added)
+    kept.forEach((l, i) => (l.itemId = data.items[i]?.id));
+    await saveLines(kept);
+    return data;
+  }, []);
+
+  const reload = useCallback(async () => {
     setLoading(true);
     try {
-      setCart(await api.getCart(idRef.current));
-    } catch (e: any) {
-      // cart finished (paid) or expired: start a fresh one next time
-      if (e?.status === 404 || e?.status === 410 || e?.status === 403) {
-        await persist(null);
-        setCart(null);
+      if (!idRef.current) {
+        setCart(await rebuild());
+        return;
       }
+      let data: api.CartData | null = null;
+      try {
+        data = await api.getCart(idRef.current);
+      } catch (e: any) {
+        if (e?.status && e.status < 500) data = null;
+        else throw e;
+      }
+      const lines = await loadLines();
+      if ((!data || !data.items.length) && lines.length) data = await rebuild();
+      setCart(data);
+    } catch {
+      /* keep what we show; next focus retries */
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [rebuild]);
 
   // restore on start; after login the store gives the customer's own latest cart
   useEffect(() => {
@@ -157,7 +200,22 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
           await api.addToCart(id, productId, qty, options);
         } else throw e;
       }
-      await reload();
+      const lines = await loadLines();
+      const pid = String(productId);
+      const hit = lines.find((l) => l.productId === pid && sameOpts(l.options, options));
+      if (hit) hit.qty += qty;
+      else lines.push({ productId: pid, qty, options });
+      try {
+        const data = await api.getCart(id);
+        const ids = new Set(lines.map((l) => l.itemId).filter(Boolean));
+        const fresh = data.items.find((it) => String(it.product_id) === pid && !ids.has(it.id));
+        if (!hit && fresh) lines[lines.length - 1].itemId = fresh.id;
+        await saveLines(lines);
+        setCart(data);
+      } catch {
+        await saveLines(lines);
+        await reload();
+      }
     },
     [ensureCart, reload]
   );
@@ -166,6 +224,12 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     async (itemId: string, qty: number) => {
       if (!idRef.current) return;
       await api.updateCartItem(idRef.current, itemId, qty);
+      const lines = await loadLines();
+      const l = lines.find((x) => x.itemId === itemId);
+      if (l) {
+        l.qty = qty;
+        await saveLines(lines);
+      }
       await reload();
     },
     [reload]
@@ -175,12 +239,14 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     async (itemId: string) => {
       if (!idRef.current) return;
       await api.removeCartItem(idRef.current, itemId);
+      await saveLines((await loadLines()).filter((x) => x.itemId !== itemId));
       await reload();
     },
     [reload]
   );
 
   const reset = useCallback(async () => {
+    await saveLines([]);
     await persist(null);
     setCart(null);
   }, []);
