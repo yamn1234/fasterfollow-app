@@ -151,6 +151,8 @@ jobs:
           set -o pipefail
           xcodebuild -workspace *.xcworkspace -scheme $(ls -d *.xcworkspace | sed 's/.xcworkspace//') -configuration Release -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -5
+          mkdir -p /tmp/out/ios && cd build/Build/Products/Release-iphonesimulator && ls && lipo -info *.app/$(ls -d *.app | sed 's/.app//') || true
+          zip -qry /tmp/out/ios/FasterFollow-ios-simulator.zip *.app && ls -la /tmp/out/ios
       - name: Build for device (compile check, unsigned)
         working-directory: native/ios
         run: |
