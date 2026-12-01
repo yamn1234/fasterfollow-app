@@ -39,6 +39,20 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible:
       id: "opt-518915100-1714411335"
+    timeout: 30000
+    optional: true
+- runFlow:
+    when:
+      notVisible:
+        id: "opt-518915100-1714411335"
+    commands:
+      - openLink: "fasterfollow://product/448533154"
+      - tapOn:
+          text: "Open"
+          optional: true
+- extendedWaitUntil:
+    visible:
+      id: "opt-518915100-1714411335"
     timeout: 40000
 - waitForAnimationToEnd
 - takeScreenshot: shots/04-product
