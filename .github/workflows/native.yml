@@ -78,6 +78,8 @@ jobs:
         run: |
           mkdir -p /tmp/out/android && cp -r shots/* /tmp/out/android/ 2>/dev/null || true
           cp -r native/e2e/shots/* /tmp/out/android/ 2>/dev/null || true
+          find "$GITHUB_WORKSPACE" "$HOME/.maestro" /tmp -path /tmp/out -prune -o -name '[01][0-9]-*.png' -print 2>/dev/null | tee /tmp/found-android.txt | xargs -I{} cp {} /tmp/out/android/ 2>/dev/null || true
+          cp /tmp/found-android.txt /tmp/out/android/ 2>/dev/null || true
           find /tmp/out/android -name '*.mp4' -delete; find /tmp/out/android/debug -name '*.png' -size +3M -delete 2>/dev/null || true
           ls /tmp/out/android || true
           cd /tmp && rm -rf cs
@@ -176,6 +178,8 @@ jobs:
         run: |
           mkdir -p /tmp/out/ios && cp -r shots/* /tmp/out/ios/ 2>/dev/null || true
           cp -r native/e2e/shots/* /tmp/out/ios/ 2>/dev/null || true
+          find "$GITHUB_WORKSPACE" "$HOME/.maestro" /tmp -path /tmp/out -prune -o -name '[01][0-9]-*.png' -print 2>/dev/null | tee /tmp/found-ios.txt | xargs -I{} cp {} /tmp/out/ios/ 2>/dev/null || true
+          cp /tmp/found-ios.txt /tmp/out/ios/ 2>/dev/null || true
           find /tmp/out/ios -name '*.mp4' -delete; find /tmp/out/ios/debug -name '*.png' -size +3M -delete 2>/dev/null || true
           ls /tmp/out/ios || true
           cd /tmp && rm -rf cs
