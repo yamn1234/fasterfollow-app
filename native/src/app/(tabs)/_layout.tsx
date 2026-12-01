@@ -22,18 +22,19 @@ export default function TabsLayout() {
         sceneStyle: { backgroundColor: c.bg },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: 'الرئيسية', tabBarIcon: icon('home') }} />
-      <Tabs.Screen name="categories" options={{ title: 'الخدمات', tabBarIcon: icon('grid') }} />
+      <Tabs.Screen name="index" options={{ tabBarButtonTestID: 'tab-home', title: 'الرئيسية', tabBarIcon: icon('home') }} />
+      <Tabs.Screen name="categories" options={{ tabBarButtonTestID: 'tab-services', title: 'الخدمات', tabBarIcon: icon('grid') }} />
       <Tabs.Screen
         name="cart"
         options={{
+          tabBarButtonTestID: 'tab-cart',
           title: 'السلة',
           tabBarIcon: icon('bag-handle'),
           tabBarBadge: count > 0 ? count : undefined,
           tabBarBadgeStyle: { backgroundColor: c.gold, color: c.goldText, fontFamily: font.bold, fontSize: 11 },
         }}
       />
-      <Tabs.Screen name="account" options={{ title: 'حسابي', tabBarIcon: icon('person') }} />
+      <Tabs.Screen name="account" options={{ tabBarButtonTestID: 'tab-account', title: 'حسابي', tabBarIcon: icon('person') }} />
     </Tabs>
   );
 }

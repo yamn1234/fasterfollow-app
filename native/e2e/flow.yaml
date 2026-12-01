@@ -1,31 +1,42 @@
 appId: com.fasterfollow.app
 ---
+# 1) Home
 - launchApp:
     clearState: true
 - extendedWaitUntil:
     visible: "وش تبي تكبّر اليوم؟"
     timeout: 40000
-- waitForAnimationToEnd
 - extendedWaitUntil:
     visible: "الأكثر طلباً"
     timeout: 20000
+- waitForAnimationToEnd
 - takeScreenshot: shots/01-home
+# 2) Platform -> category products
 - tapOn: "تيك توك"
 - extendedWaitUntil:
     visible: ".*ر\\.س.*"
     timeout: 30000
+- waitForAnimationToEnd
 - takeScreenshot: shots/02-category
-- back
-- tapOn: "الخدمات"
+# 3) Services tab
+- launchApp:
+    stopApp: true
+- tapOn:
+    id: "tab-services"
 - extendedWaitUntil:
     visible: "خدمات انستقرام"
     timeout: 30000
 - takeScreenshot: shots/03-services
+# 4) Product -> choose package + link -> add to cart
 - openLink: "fasterfollow://product/448533154"
+- tapOn:
+    text: "Open"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "opt-518915100-1714411335"
     timeout: 40000
+- waitForAnimationToEnd
 - takeScreenshot: shots/04-product
 - tapOn:
     id: "opt-518915100-1714411335"
@@ -43,11 +54,16 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible: "تمت الإضافة للسلة"
     timeout: 30000
-- tapOn: "عرض السلة"
+- tapOn: "متابعة التسوق"
+# 5) Cart -> checkout requires login
+- launchApp:
+    stopApp: true
+- tapOn:
+    id: "tab-cart"
 - extendedWaitUntil:
     visible: "الإجمالي"
     timeout: 30000
-- assertVisible: ".*15.*"
+- assertVisible: ".*15 ر\\.س.*"
 - takeScreenshot: shots/06-cart
 - tapOn:
     id: "checkout-btn"
@@ -57,16 +73,26 @@ appId: com.fasterfollow.app
 - takeScreenshot: shots/07-login
 - tapOn: "رقم الجوال"
 - takeScreenshot: shots/08-login-mobile
-- back
-- tapOn: "حسابي"
+# 6) Account
+- launchApp:
+    stopApp: true
+- tapOn:
+    id: "tab-account"
 - extendedWaitUntil:
     visible: "سياسة الخصوصية"
     timeout: 10000
 - takeScreenshot: shots/09-account
-- tapOn: "الرئيسية"
+# 7) Search
+- tapOn:
+    id: "tab-home"
 - tapOn: "ابحث: متابعين، لايكات، مشاهدات…"
+- extendedWaitUntil:
+    visible:
+      id: "search-input"
+    timeout: 10000
 - inputText: "مشاهدات"
 - extendedWaitUntil:
-    visible: ".*مشاهدات.*ر\\.س.*|.*ر\\.س.*"
+    visible: ".*ر\\.س.*"
     timeout: 30000
+- hideKeyboard
 - takeScreenshot: shots/10-search
