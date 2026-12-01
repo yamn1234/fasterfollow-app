@@ -140,8 +140,8 @@
                   },
                   "children" : [ {
                     "attributes" : {
-                      "text" : "4:19",
-                      "accessibilityText" : "4:19 PM",
+                      "text" : "4:15",
+                      "accessibilityText" : "4:15 PM",
                       "ignoreBoundsFiltering" : "false",
                       "resource-id" : "com.android.systemui:id/clock",
                       "clickable" : "false",

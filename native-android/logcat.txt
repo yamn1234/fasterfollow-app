@@ -1,7 +1,0 @@
-12-01 16:18:43.224  4211  4242 I ReactNativeJS: Running "main"
-12-01 16:19:20.746  4757  4788 I ReactNativeJS: Running "main"
-12-01 16:20:43.678  5449  5469 I ReactNativeJS: Running "main"
-12-01 16:21:08.663  5537  5537 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-01 16:21:11.867  5687  5706 I ReactNativeJS: Running "main"
-12-01 16:21:29.116  5822  5843 I ReactNativeJS: Running "main"
-12-01 16:22:03.026  3945  3945 I AndroidRuntime: VM exiting with result code 0.
