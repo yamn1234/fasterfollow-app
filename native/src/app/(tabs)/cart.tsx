@@ -12,7 +12,7 @@ import * as api from '../../lib/api';
 
 export default function CartScreen() {
   const { c } = useTheme();
-  const { cart, cartId, reload, setQty, remove, loading } = useCart();
+  const { cart, cartId, reload, setQty, remove, loading, ensureCart } = useCart();
   const { loggedIn } = useAuth();
   const [coupon, setCoupon] = useState('');
   const [busy, setBusy] = useState<string | null>(null);
@@ -41,12 +41,12 @@ export default function CartScreen() {
 
   const checkout = () =>
     act('checkout', async () => {
-      if (!cartId) return;
       if (!loggedIn) {
         router.push({ pathname: '/login', params: { then: 'checkout' } });
         return;
       }
-      const st = await api.cartStatus(cartId);
+      const id = cartId ?? (await ensureCart());
+      const st = await api.cartStatus(id);
       if (st.next_step?.to === 'checkout' && st.next_step.url) {
         router.push({ pathname: '/checkout', params: { url: st.next_step.url } });
       } else if (st.next_step?.to === 'login') {
