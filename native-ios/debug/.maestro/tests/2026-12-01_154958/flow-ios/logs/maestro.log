@@ -1,0 +1,37 @@
+15:50:27.933 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+15:50:27.935 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+15:50:27.937 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+15:50:27.937 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+15:50:27.937 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" with clear state RUNNING
+15:50:27.938 [ INFO] maestro.Maestro.clearAppState$lambda$9: Clearing app state com.fasterfollow.app
+15:50:31.791 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+15:50:31.791 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+15:50:32.206 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" with clear state COMPLETED
+15:50:32.207 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "وش تبي تكبّر اليوم؟" is visible RUNNING
+15:50:34.915 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "وش تبي تكبّر اليوم؟" is visible COMPLETED
+15:50:34.918 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "الأكثر طلباً" is visible RUNNING
+15:50:35.175 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "الأكثر طلباً" is visible COMPLETED
+15:50:35.175 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+15:50:35.178 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+15:50:35.179 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+15:50:35.179 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+15:50:36.047 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+15:50:36.047 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+15:50:37.893 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+15:50:37.894 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/01-home RUNNING
+15:50:37.897 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+15:50:37.898 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+15:50:38.043 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/01-home COMPLETED
+15:50:38.044 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "تيك توك" RUNNING
+15:50:38.252 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=تيك توك, title=, value=, text=, hintText=, resource-id=, bounds=[226,424][319,513], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=226, y=424, width=93, height=89))
+15:50:41.651 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via settled hierarchy
+15:50:41.655 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (272, 468) using hierarchy based logic for wait
+15:50:41.656 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+15:50:41.656 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+15:50:45.826 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+15:50:45.826 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "تيك توك" COMPLETED
+15:50:45.826 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "خدمات تيك توك" is visible RUNNING
+15:51:16.401 [ERROR] maestro.orchestra.Orchestra.executeCommands: [Command execution] CommandFailed: Assertion is false: "خدمات تيك توك" is visible
+15:51:16.740 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+15:51:16.741 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+15:51:16.894 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "خدمات تيك توك" is visible FAILED
