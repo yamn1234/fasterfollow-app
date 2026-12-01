@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <testsuites>
-  <testsuite name="Test Suite" device="iPhone 17 Pro Max - iOS 26.5 - C7E47F48-6A76-4B9F-AC71-6B8190967A94" tests="1" failures="0" time="100.384" timestamp="2026-12-01T14:36:21">
-    <testcase id="flow-ios" name="flow-ios" classname="flow-ios" file="native/e2e/flow-ios.yaml" time="100.362" timestamp="2026-12-01T14:36:21" status="SUCCESS"/>
+  <testsuite name="Test Suite" device="iPhone 17 Pro Max - iOS 26.5 - C7E47F48-6A76-4B9F-AC71-6B8190967A94" tests="1" failures="0" time="94.593" timestamp="2026-12-01T15:11:16">
+    <testcase id="flow-ios" name="flow-ios" classname="flow-ios" file="native/e2e/flow-ios.yaml" time="94.561" timestamp="2026-12-01T15:11:16" status="SUCCESS"/>
   </testsuite>
 </testsuites>
