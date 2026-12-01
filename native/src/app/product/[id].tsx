@@ -45,7 +45,8 @@ export default function ProductScreen() {
     }
   }, [id]);
   useEffect(() => {
-    load();
+    // first load runs after the screen mounts
+    Promise.resolve().then(load);
   }, [load]);
 
   const base = useMemo(() => {

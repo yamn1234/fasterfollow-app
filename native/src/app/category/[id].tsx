@@ -39,7 +39,8 @@ export default function CategoryScreen() {
     }
   }, [id, name]);
   useEffect(() => {
-    load();
+    // first load runs after the screen mounts
+    Promise.resolve().then(load);
   }, [load]);
 
   const loadMore = async () => {

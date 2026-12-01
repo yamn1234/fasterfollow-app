@@ -17,6 +17,8 @@ jobs:
       - run: npm ci
       - name: Typecheck
         run: npx tsc --noEmit
+      - name: Lint
+        run: npx eslint src
       - name: Live API contract test (Salla storefront)
         run: npx --yes tsx tests/api-contract.ts
       - name: JS bundles (Android + iOS)

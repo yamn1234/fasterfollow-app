@@ -14,13 +14,11 @@ export default function Search() {
   const [err, setErr] = useState<string | null>(null);
   const seq = useRef(0);
   const tw = (width - 16 * 2 - 12) / 2;
+  const shown = q.trim().length < 2 ? null : items;
 
   useEffect(() => {
     const term = q.trim();
-    if (term.length < 2) {
-      setItems(null);
-      return;
-    }
+    if (term.length < 2) return;
     const my = ++seq.current;
     const t = setTimeout(async () => {
       setLoading(true);
@@ -53,11 +51,11 @@ export default function Search() {
           style={{ flex: 1, color: c.text, fontFamily: font.semibold, fontSize: 16 }}
         />
       </View>
-      {loading && !items ? (
+      {loading && !shown ? (
         <Loading />
       ) : (
         <FlatList
-          data={items ?? []}
+          data={shown ?? []}
           numColumns={2}
           keyExtractor={(p) => String(p.id)}
           columnWrapperStyle={{ gap: 12 }}
@@ -67,7 +65,7 @@ export default function Search() {
           ListEmptyComponent={
             err ? (
               <Empty icon="cloud-offline-outline" title={err} />
-            ) : items ? (
+            ) : shown ? (
               <Empty icon="search-outline" title="ما لقينا نتائج" sub="جرّب كلمة ثانية مثل: متابعين، مشاهدات، سناب" />
             ) : (
               <Empty icon="search-outline" title="وش تدور عليه؟" sub="اكتب اسم الخدمة أو المنصة" />

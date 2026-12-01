@@ -35,7 +35,8 @@ export default function Home() {
     }
   }, []);
   useEffect(() => {
-    load();
+    // first load runs after the screen mounts
+    Promise.resolve().then(load);
   }, [load]);
 
   const hour = new Date().getHours();

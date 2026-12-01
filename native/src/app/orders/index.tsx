@@ -27,7 +27,8 @@ export default function Orders() {
     }
   }, []);
   useEffect(() => {
-    load();
+    // first load runs after the screen mounts
+    Promise.resolve().then(load);
   }, [load]);
 
   if (err) return <ErrorView message={err} onRetry={load} />;

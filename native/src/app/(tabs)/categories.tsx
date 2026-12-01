@@ -33,7 +33,8 @@ export default function Categories() {
     }
   }, []);
   useEffect(() => {
-    load();
+    // first load runs after the screen mounts
+    Promise.resolve().then(load);
   }, [load]);
 
   const go = (cat: api.Category) => router.push({ pathname: '/category/[id]', params: { id: String(cat.id_), name: cat.name } });
