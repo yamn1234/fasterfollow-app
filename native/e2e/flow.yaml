@@ -19,8 +19,8 @@ appId: com.fasterfollow.app
 - waitForAnimationToEnd
 - takeScreenshot: shots/02-category
 # 3) Services tab
-- launchApp:
-    stopApp: true
+- stopApp
+- launchApp
 - tapOn:
     id: "tab-services"
 - extendedWaitUntil:
@@ -56,8 +56,8 @@ appId: com.fasterfollow.app
     timeout: 30000
 - tapOn: "متابعة التسوق"
 # 5) Cart -> checkout requires login
-- launchApp:
-    stopApp: true
+- stopApp
+- launchApp
 - tapOn:
     id: "tab-cart"
 - extendedWaitUntil:
@@ -74,8 +74,8 @@ appId: com.fasterfollow.app
 - tapOn: "رقم الجوال"
 - takeScreenshot: shots/08-login-mobile
 # 6) Account
-- launchApp:
-    stopApp: true
+- stopApp
+- launchApp
 - tapOn:
     id: "tab-account"
 - extendedWaitUntil:

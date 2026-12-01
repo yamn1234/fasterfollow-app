@@ -71,12 +71,14 @@ jobs:
           script: |
             adb install -r /tmp/app-e2e.apk
             sleep 20
-            mkdir -p shots && maestro test native/e2e/flow.yaml --format junit --output shots/report.xml || (adb exec-out screencap -p > shots/fail.png; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt; exit 1)
+            mkdir -p shots && maestro test native/e2e/flow.yaml --format junit --output shots/report.xml --debug-output shots/debug || (adb exec-out screencap -p > shots/fail.png; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt; exit 1)
             adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt
       - name: Save results
         if: always()
         run: |
           mkdir -p /tmp/out/android && cp -r shots/* /tmp/out/android/ 2>/dev/null || true
+          cp -r native/e2e/shots/* /tmp/out/android/ 2>/dev/null || true
+          find /tmp/out/android -name '*.mp4' -delete; find /tmp/out/android/debug -name '*.png' -size +3M -delete 2>/dev/null || true
           ls /tmp/out/android || true
           cd /tmp && rm -rf cs
           for i in 1 2 3 4; do
@@ -165,7 +167,7 @@ jobs:
           mkdir -p shots
           curl -fsSL "https://get.maestro.mobile.dev" | bash
           export PATH="$HOME/.maestro/bin:$PATH"
-          maestro --device "$DEV" test native/e2e/flow-ios.yaml || { xcrun simctl io "$DEV" screenshot shots/fail.png; FAIL=1; }
+          maestro --device "$DEV" test native/e2e/flow-ios.yaml --format junit --output shots/report.xml --debug-output shots/debug || { xcrun simctl io "$DEV" screenshot shots/fail.png; FAIL=1; }
           xcrun simctl spawn "$DEV" log show --last 10m --predicate 'process CONTAINS[c] "fasterfollow"' --style compact | grep -iE "crash|fatal|exception|ReactNativeJS.*error" | tail -40 > shots/ios-log.txt || true
           ls -la shots
           [ -z "${FAIL:-}" ]
@@ -173,6 +175,8 @@ jobs:
         if: always()
         run: |
           mkdir -p /tmp/out/ios && cp -r shots/* /tmp/out/ios/ 2>/dev/null || true
+          cp -r native/e2e/shots/* /tmp/out/ios/ 2>/dev/null || true
+          find /tmp/out/ios -name '*.mp4' -delete; find /tmp/out/ios/debug -name '*.png' -size +3M -delete 2>/dev/null || true
           ls /tmp/out/ios || true
           cd /tmp && rm -rf cs
           for i in 1 2 3 4; do
