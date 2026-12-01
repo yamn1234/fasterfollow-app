@@ -73,6 +73,7 @@ jobs:
           script: |
             adb install -r /tmp/app-e2e.apk
             sleep 20
+            adb shell settings put global hide_error_dialogs 1 || true; adb shell am force-stop com.google.android.apps.nexuslauncher || true
             mkdir -p shots && maestro test native/e2e/flow.yaml --format junit --output shots/report.xml --debug-output shots/debug || (adb exec-out screencap -p > shots/fail.png; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt; exit 1)
             adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt
       - name: Save results

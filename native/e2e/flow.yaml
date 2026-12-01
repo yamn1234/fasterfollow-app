@@ -6,6 +6,9 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible: "وش تبي تكبّر اليوم؟"
     timeout: 40000
+- tapOn:
+    text: "Wait"
+    optional: true
 - extendedWaitUntil:
     visible: "الأكثر طلباً"
     timeout: 20000
@@ -24,6 +27,9 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible: "وش تبي تكبّر اليوم؟"
     timeout: 40000
+- tapOn:
+    text: "Wait"
+    optional: true
 - waitForAnimationToEnd
 - tapOn:
     id: "tab-services"
@@ -67,6 +73,9 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible: "وش تبي تكبّر اليوم؟"
     timeout: 40000
+- tapOn:
+    text: "Wait"
+    optional: true
 - waitForAnimationToEnd
 - tapOn:
     id: "tab-cart"
@@ -101,6 +110,9 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible: "وش تبي تكبّر اليوم؟"
     timeout: 40000
+- tapOn:
+    text: "Wait"
+    optional: true
 - waitForAnimationToEnd
 - tapOn:
     id: "tab-account"
@@ -118,6 +130,9 @@ appId: com.fasterfollow.app
 - extendedWaitUntil:
     visible: "وش تبي تكبّر اليوم؟"
     timeout: 40000
+- tapOn:
+    text: "Wait"
+    optional: true
 - waitForAnimationToEnd
 - tapOn:
     id: "tab-account"
