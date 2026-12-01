@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<testsuites>
-  <testsuite name="Test Suite" device="iPhone 17 Pro Max - iOS 26.5 - C7E47F48-6A76-4B9F-AC71-6B8190967A94" tests="1" failures="1" time="91.381" timestamp="2026-12-01T13:39:35">
-    <testcase id="flow-ios" name="flow-ios" classname="flow-ios" file="native/e2e/flow-ios.yaml" time="91.319" timestamp="2026-12-01T13:39:35" status="ERROR">
-      <failure>Element not found: Text matching regex: ابحث: متابعين، لايكات، مشاهدات…</failure>
-    </testcase>
-  </testsuite>
-</testsuites>
