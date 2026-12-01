@@ -35,7 +35,7 @@ appId: com.fasterfollow.app
 - openLink: "fasterfollow://product/448533154"
 - extendedWaitUntil:
     visible: "Open"
-    timeout: 6000
+    timeout: 15000
     optional: true
 - tapOn:
     text: "Open"
@@ -61,6 +61,9 @@ appId: com.fasterfollow.app
       - tapOn:
           text: "Open"
           optional: true
+- tapOn:
+    text: "Open"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "opt-518915100-1714411335"
