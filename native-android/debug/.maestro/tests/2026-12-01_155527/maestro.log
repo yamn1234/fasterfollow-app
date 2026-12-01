@@ -1,0 +1,32 @@
+15:55:27.788 [ INFO] maestro.cli.report.TestDebugReporter.logSystemInfo: Debug output path: /home/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_155527
+15:55:27.793 [ INFO] MAESTRO.logSystemInfo: ---- System Info ----
+15:55:27.800 [ INFO] MAESTRO.logSystemInfo: Maestro Version: 2.13.0
+15:55:27.800 [ INFO] MAESTRO.logSystemInfo: CI: github
+15:55:27.801 [ INFO] MAESTRO.logSystemInfo: OS Name: Linux
+15:55:27.801 [ INFO] MAESTRO.logSystemInfo: OS Version: 7.0.0-1020-azure
+15:55:27.801 [ INFO] MAESTRO.logSystemInfo: Architecture: amd64
+15:55:27.806 [ INFO] MAESTRO.logSystemInfo: Java Version: 17
+15:55:27.816 [ INFO] MAESTRO.logSystemInfo: Xcode Version: null
+15:55:27.821 [ INFO] MAESTRO.logSystemInfo: Flutter Version: Undefined
+15:55:27.826 [ INFO] MAESTRO.logSystemInfo: Flutter Channel: Undefined
+15:55:27.826 [ INFO] MAESTRO.logSystemInfo: ---------------------
+15:55:28.219 [DEBUG] io.micrometer.common.util.internal.logging.InternalLoggerFactory.newDefaultFactory: Using SLF4J as the default logging framework
+15:55:43.348 [ INFO] maestro.cli.command.TestCommand.runShardSuite: [shard 1] Selected device emulator-5554 using port 36739 with execution plan ExecutionPlan(flowsToRun=[/home/runner/work/fasterfollow-app/fasterfollow-app/native/e2e/flow.yaml], sequence=FlowSequence(flows=[], continueOnFailure=true), workspaceConfig=WorkspaceConfig(flows=null, includeTags=null, excludeTags=null, executionOrder=null, baselineBranch=null, notifications=null, disableRetries=false, platform=PlatformConfiguration(android=AndroidConfiguration(disableAnimations=false), ios=IOSConfiguration(disableAnimations=false, snapshotKeyHonorModalViews=null)), testOutputDir=null))
+15:55:58.540 [ INFO] maestro.cli.runner.TestSuiteInteractor.runFlow:  Running flow flow
+15:55:58.633 [ INFO] maestro.Maestro.cachedDeviceInfo_delegate$lambda$0: Getting device info
+15:55:59.351 [ INFO] maestro.Maestro.cachedDeviceInfo_delegate$lambda$0: Got device info: DeviceInfo(platform=ANDROID, widthPixels=1080, heightPixels=2400, widthGrid=1080, heightGrid=2400)
+15:55:59.888 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+15:55:59.895 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+15:55:59.898 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+15:55:59.898 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+15:55:59.898 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" with clear state RUNNING
+15:55:59.900 [ INFO] maestro.Maestro.clearAppState$lambda$9: Clearing app state com.fasterfollow.app
+15:56:01.733 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+15:56:01.738 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+15:56:02.716 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" with clear state COMPLETED
+15:56:02.718 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "وش تبي تكبّر اليوم؟" is visible RUNNING
+15:56:43.235 [ERROR] maestro.orchestra.Orchestra.executeCommands: [Command execution] CommandFailed: Assertion is false: "وش تبي تكبّر اليوم؟" is visible
+15:56:44.498 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+15:56:44.512 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+15:56:46.735 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "وش تبي تكبّر اليوم؟" is visible FAILED
+15:56:49.864 [ INFO] maestro.cli.report.TestDebugReporter.deleteOldFiles: Performing purge of logs older than 14 days from /home/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests
