@@ -1,0 +1,186 @@
+12:54:21.862 [ INFO] maestro.cli.report.TestDebugReporter.logSystemInfo: Debug output path: /Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_125421
+12:54:21.866 [ INFO] MAESTRO.logSystemInfo: ---- System Info ----
+12:54:21.867 [ INFO] MAESTRO.logSystemInfo: Maestro Version: 2.13.0
+12:54:21.867 [ INFO] MAESTRO.logSystemInfo: CI: github
+12:54:21.867 [ INFO] MAESTRO.logSystemInfo: OS Name: Mac OS X
+12:54:21.868 [ INFO] MAESTRO.logSystemInfo: OS Version: 26.7.2
+12:54:21.868 [ INFO] MAESTRO.logSystemInfo: Architecture: aarch64
+12:54:21.870 [ INFO] MAESTRO.logSystemInfo: Java Version: 21
+12:54:22.009 [ INFO] MAESTRO.logSystemInfo: Xcode Version: 26.6
+12:54:22.082 [ INFO] MAESTRO.logSystemInfo: Flutter Version: Undefined
+12:54:22.117 [ INFO] MAESTRO.logSystemInfo: Flutter Channel: Undefined
+12:54:22.117 [ INFO] MAESTRO.logSystemInfo: ---------------------
+12:54:22.222 [DEBUG] io.micrometer.common.util.internal.logging.InternalLoggerFactory.newDefaultFactory: Using SLF4J as the default logging framework
+12:54:27.069 [ INFO] maestro.cli.command.TestCommand.runShardSuite: [shard 1] Selected device C7E47F48-6A76-4B9F-AC71-6B8190967A94 using port 50043 with execution plan ExecutionPlan(flowsToRun=[/Users/runner/work/fasterfollow-app/fasterfollow-app/native/e2e/flow-ios.yaml], sequence=FlowSequence(flows=[], continueOnFailure=true), workspaceConfig=WorkspaceConfig(flows=null, includeTags=null, excludeTags=null, executionOrder=null, baselineBranch=null, notifications=null, disableRetries=false, platform=PlatformConfiguration(android=AndroidConfiguration(disableAnimations=false), ios=IOSConfiguration(disableAnimations=false, snapshotKeyHonorModalViews=null)), testOutputDir=null))
+12:54:28.271 [TRACE] ios.xctest.XCTestIOSDevice.open: Opening a connection
+12:54:28.271 [TRACE] xcuitest.XCTestDriverClient.restartXCTestRunner: Restarting XCTest Runner (uninstalling, installing and starting)
+12:54:28.272 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:28.273 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:28.274 [TRACE] xcuitest.XCTestDriverClient.restartXCTestRunner: XCTest Runner uninstalled, will install and start it
+12:54:28.274 [ INFO] xcuitest.installer.LocalXCTestInstaller.start$lambda$3: start()
+12:54:28.274 [ INFO] xcuitest.installer.LocalXCTestInstaller.start$lambda$3: [Start] Install XCUITest runner on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:28.274 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:28.275 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:28.275 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Start] Writing build products
+12:54:28.410 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Done] Writing build products
+12:54:28.410 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Start] Writing maestro-driver-iosUITests-Runner app
+12:54:29.067 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Done] Writing maestro-driver-iosUITests-Runner app
+12:54:29.067 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Start] Writing maestro-driver-ios app
+12:54:29.077 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Done] Writing maestro-driver-ios app
+12:54:29.078 [ INFO] xcuitest.installer.LocalXCTestInstaller.startXCTestRunner: Installing driver with xcodebuild
+12:54:29.080 [ INFO] xcuitest.installer.LocalXCTestInstaller.startXCTestRunner: [Start] Running XcUITest with `xcodebuild test-without-building` with 50043 and config: IOSDriverConfig(prebuiltRunner=false, sourceDirectory=driver-iPhoneSimulator, context=CLI, snapshotKeyHonorModalViews=null)
+12:54:29.081 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcodebuild, test-without-building, -xctestrun, /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/C7E47F48-6A76-4B9F-AC71-6B8190967A9417269327995399219261/maestro-driver-ios-config.xctestrun, -destination, id=C7E47F48-6A76-4B9F-AC71-6B8190967A94, -derivedDataPath, /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/maestro_xctestrunner_xcodebuild_output17010835159002737359] with {TEST_RUNNER_PORT=50043}
+12:54:29.087 [ INFO] xcuitest.installer.LocalXCTestInstaller.startXCTestRunner: [Done] Running XcUITest with `xcodebuild test-without-building`
+12:54:29.087 [ INFO] xcuitest.installer.LocalXCTestInstaller.start$lambda$3: [Done] Install XCUITest runner on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:29.087 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:29.088 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:29.613 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:29.614 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:30.124 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:30.125 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:30.700 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:30.701 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:31.271 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:31.272 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:31.916 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:31.917 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:32.512 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:32.513 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:33.098 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:33.102 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:33.677 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:33.678 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:34.188 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:34.189 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:34.704 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:34.705 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:35.265 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:35.272 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:35.871 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:35.886 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:36.390 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:36.391 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:37.044 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:37.125 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:37.743 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:37.744 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:38.363 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:38.370 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:38.897 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:38.898 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:39.515 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:39.516 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:40.120 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:40.127 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:40.748 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:40.749 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:50043
+12:54:41.281 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:41.298 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Done] Perform XCUITest driver status check on C7E47F48-6A76-4B9F-AC71-6B8190967A94
+12:54:41.356 [ INFO] maestro.cli.runner.TestSuiteInteractor.runFlow:  Running flow flow-ios
+12:54:41.369 [ INFO] maestro.Maestro.cachedDeviceInfo_delegate$lambda$0: Getting device info
+12:54:41.913 [ INFO] maestro.Maestro.cachedDeviceInfo_delegate$lambda$0: Got device info: DeviceInfo(platform=IOS, widthPixels=1320, heightPixels=2868, widthGrid=440, heightGrid=956)
+12:54:41.993 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+12:54:41.996 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+12:54:41.996 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+12:54:41.997 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+12:54:41.997 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" with clear state RUNNING
+12:54:41.998 [ INFO] maestro.Maestro.clearAppState$lambda$9: Clearing app state com.fasterfollow.app
+12:54:41.999 [ INFO] util.LocalSimulatorUtils.clearAppState: Clearing app com.fasterfollow.app state
+12:54:41.999 [ INFO] util.LocalSimulatorUtils.terminate: [Start] Terminating app com.fasterfollow.app
+12:54:41.999 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, terminate, C7E47F48-6A76-4B9F-AC71-6B8190967A94, com.fasterfollow.app] with {}
+12:54:42.523 [ERROR] util.CommandLineUtils.runCommand: Process failed with exit code 3
+12:54:42.523 [ERROR] util.CommandLineUtils.runCommand: Error output An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate com.fasterfollow.app.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "com.fasterfollow.app" failed. found nothing to terminate
+	found nothing to terminate
+
+12:54:42.523 [ INFO] util.LocalSimulatorUtils.terminate: [Done] Terminating app com.fasterfollow.app
+12:54:43.413 [ INFO] util.LocalSimulatorUtils.reinstallApp: Copying app binary from /Users/runner/Library/Developer/CoreSimulator/Devices/C7E47F48-6A76-4B9F-AC71-6B8190967A94/data/Containers/Bundle/Application/29499E9C-4D74-42D1-A125-32C9D8FF7205/fastrfwlw.app to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/12418522817063555295/com.fasterfollow.app-1796129683410.app
+12:54:43.690 [ INFO] util.LocalSimulatorUtils.reinstallApp: Reinstalling and launching com.fasterfollow.app
+12:54:43.690 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, uninstall, C7E47F48-6A76-4B9F-AC71-6B8190967A94, com.fasterfollow.app] with {}
+12:54:44.252 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, install, C7E47F48-6A76-4B9F-AC71-6B8190967A94, /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/12418522817063555295/com.fasterfollow.app-1796129683410.app] with {}
+12:54:46.312 [ INFO] util.LocalSimulatorUtils.reinstallApp: App com.fasterfollow.app reinstalled and launched
+12:54:46.321 [ INFO] device.SimctlIOSDevice.setPermissions: [Start] Setting permissions all=allow through applesimutils
+12:54:46.322 [ INFO] util.LocalSimulatorUtils.setAppleSimutilsPermissions: [Start] Setting permissions via pinned applesimutils
+12:54:46.322 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [/Users/runner/.maestro/deps/applesimutils, --byId, C7E47F48-6A76-4B9F-AC71-6B8190967A94, --bundle, com.fasterfollow.app, --setPermissions, calendar=YES,camera=YES,contacts=YES,faceid=YES,homekit=YES,medialibrary=YES,microphone=YES,motion=YES,photos=YES,reminders=YES,siri=YES,speech=YES,userTracking=YES] with {}
+12:54:47.312 [ INFO] util.LocalSimulatorUtils.setAppleSimutilsPermissions: [Done] Setting permissions pinned applesimutils
+12:54:47.313 [ INFO] device.SimctlIOSDevice.setPermissions: [Done] Setting permissions through applesimutils
+12:54:47.317 [ INFO] device.SimctlIOSDevice.setPermissions: [Start] Setting Permissions all=allow through simctl
+12:54:47.318 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, privacy, C7E47F48-6A76-4B9F-AC71-6B8190967A94, grant, location-always, com.fasterfollow.app] with {}
+12:54:47.919 [ INFO] device.SimctlIOSDevice.setPermissions: [Done] Setting Permissions all=allow through simctl
+12:54:47.959 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+12:54:47.964 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+12:54:47.993 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, launch, C7E47F48-6A76-4B9F-AC71-6B8190967A94, com.fasterfollow.app] with {}
+12:54:48.464 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" with clear state COMPLETED
+12:54:48.465 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "وش تبي تكبّر اليوم؟" is visible RUNNING
+12:54:51.260 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "وش تبي تكبّر اليوم؟" is visible COMPLETED
+12:54:51.265 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "الأكثر طلباً" is visible RUNNING
+12:54:51.513 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "الأكثر طلباً" is visible COMPLETED
+12:54:51.513 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+12:54:51.520 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+12:54:51.522 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+12:54:51.522 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:52.644 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+12:54:52.647 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:53.613 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+12:54:53.628 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/01-home RUNNING
+12:54:53.631 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+12:54:53.632 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:53.864 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/01-home COMPLETED
+12:54:53.865 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "تيك توك" RUNNING
+12:54:54.172 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=تيك توك, title=, value=, text=, hintText=, resource-id=, bounds=[226,424][319,513], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=226, y=424, width=93, height=89))
+12:54:54.199 [ INFO] device.IOSDevice.invoke-F9mIFpk: Waiting for animation to end with timeout 3000
+12:54:54.546 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+12:54:54.562 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (272, 468) using hierarchy based logic for wait
+12:54:54.565 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+12:54:54.565 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:55.503 [ INFO] device.IOSDevice.invoke-F9mIFpk: Waiting for animation to end with timeout 3000
+12:54:57.901 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+12:54:57.902 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "تيك توك" COMPLETED
+12:54:57.902 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "خدمات تيك توك" is visible RUNNING
+12:54:58.153 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "خدمات تيك توك" is visible COMPLETED
+12:54:58.154 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+12:54:58.155 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+12:54:58.155 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+12:54:58.155 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:58.422 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+12:54:58.422 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:59.177 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+12:54:59.178 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/02-category RUNNING
+12:54:59.179 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+12:54:59.179 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:54:59.374 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/02-category COMPLETED
+12:54:59.375 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Stop com.fasterfollow.app RUNNING
+12:54:59.401 [ INFO] maestro.Maestro.stopApp$lambda$7: Stopping app com.fasterfollow.app
+12:55:00.421 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Stop com.fasterfollow.app COMPLETED
+12:55:00.423 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" RUNNING
+12:55:00.424 [ INFO] device.SimctlIOSDevice.setPermissions: [Start] Setting permissions all=allow through applesimutils
+12:55:00.424 [ INFO] util.LocalSimulatorUtils.setAppleSimutilsPermissions: [Start] Setting permissions via pinned applesimutils
+12:55:00.425 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [/Users/runner/.maestro/deps/applesimutils, --byId, C7E47F48-6A76-4B9F-AC71-6B8190967A94, --bundle, com.fasterfollow.app, --setPermissions, calendar=YES,camera=YES,contacts=YES,faceid=YES,homekit=YES,medialibrary=YES,microphone=YES,motion=YES,photos=YES,reminders=YES,siri=YES,speech=YES,userTracking=YES] with {}
+12:55:01.762 [ INFO] util.LocalSimulatorUtils.setAppleSimutilsPermissions: [Done] Setting permissions pinned applesimutils
+12:55:01.762 [ INFO] device.SimctlIOSDevice.setPermissions: [Done] Setting permissions through applesimutils
+12:55:01.762 [ INFO] device.SimctlIOSDevice.setPermissions: [Start] Setting Permissions all=allow through simctl
+12:55:01.762 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, privacy, C7E47F48-6A76-4B9F-AC71-6B8190967A94, grant, location-always, com.fasterfollow.app] with {}
+12:55:01.938 [ INFO] device.SimctlIOSDevice.setPermissions: [Done] Setting Permissions all=allow through simctl
+12:55:01.952 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+12:55:01.958 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+12:55:01.963 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcrun, simctl, launch, C7E47F48-6A76-4B9F-AC71-6B8190967A94, com.fasterfollow.app] with {}
+12:55:02.277 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" COMPLETED
+12:55:02.277 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: tab-services RUNNING
+12:55:04.629 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=الخدمات, tab, 2 of 4, title=, value=, text=, hintText=, resource-id=tab-services, bounds=[220,873][330,922], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=220, y=873, width=110, height=49))
+12:55:04.630 [ INFO] device.IOSDevice.invoke-F9mIFpk: Waiting for animation to end with timeout 3000
+12:55:04.951 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+12:55:04.952 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (275, 897) using hierarchy based logic for wait
+12:55:04.953 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+12:55:04.953 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:55:05.534 [ INFO] device.IOSDevice.invoke-F9mIFpk: Waiting for animation to end with timeout 3000
+12:55:05.829 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+12:55:05.830 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: tab-services COMPLETED
+12:55:05.830 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "خدمات انستقرام" is visible RUNNING
+12:55:36.505 [ERROR] maestro.orchestra.Orchestra.executeCommands: [Command execution] CommandFailed: Assertion is false: "خدمات انستقرام" is visible
+12:55:36.813 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+12:55:36.813 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+12:55:36.974 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "خدمات انستقرام" is visible FAILED
+12:55:39.569 [ INFO] maestro.cli.report.TestDebugReporter.deleteOldFiles: Performing purge of logs older than 14 days from /Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests
