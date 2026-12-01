@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="test" tests="1" failures="1" time="110.649" timestamp="2026-12-01T12:50:39">
+    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="110.567" timestamp="2026-12-01T12:50:40" status="ERROR">
+      <failure>Element not found: Id matching regex: add-to-cart</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
