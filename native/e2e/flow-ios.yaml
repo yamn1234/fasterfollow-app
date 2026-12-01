@@ -33,6 +33,10 @@ appId: com.fasterfollow.app
 - takeScreenshot: shots/03-services
 # 4) Product -> choose package + link -> add to cart
 - openLink: "fasterfollow://product/448533154"
+- extendedWaitUntil:
+    visible: "Open"
+    timeout: 6000
+    optional: true
 - tapOn:
     text: "Open"
     optional: true
@@ -46,7 +50,14 @@ appId: com.fasterfollow.app
       notVisible:
         id: "opt-518915100-1714411335"
     commands:
+      - tapOn:
+          text: "Open"
+          optional: true
       - openLink: "fasterfollow://product/448533154"
+      - extendedWaitUntil:
+          visible: "Open"
+          timeout: 6000
+          optional: true
       - tapOn:
           text: "Open"
           optional: true
