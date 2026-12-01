@@ -4,7 +4,7 @@
     "kind" : "MAESTRO_LOG",
     "format" : "TXT",
     "relativePath" : "logs/maestro.log",
-    "sizeBytes" : 41922
+    "sizeBytes" : 41523
   }, {
     "kind" : "TAKE_SCREENSHOT",
     "format" : "PNG",
@@ -24,12 +24,12 @@
     "kind" : "COMMAND_METADATA",
     "format" : "JSON",
     "relativePath" : "commands.json",
-    "sizeBytes" : 35228
+    "sizeBytes" : 35242
   }, {
     "kind" : "DEVICE_LOG",
     "format" : "TXT",
     "relativePath" : "logs/device-logcat.txt",
-    "sizeBytes" : 7032302,
+    "sizeBytes" : 5533823,
     "metadata" : {
       "source" : "emulator"
     }
