@@ -86,14 +86,13 @@ appId: com.fasterfollow.app
 - tapOn:
     id: "login-mobile-web"
 - extendedWaitUntil:
-    visible: ".*(رقم الجوال|البريد الإلكتروني|تسجيل الدخول|Phone|Email).*"
+    notVisible: "نجهّز لك صفحة الدخول…"
     timeout: 45000
     optional: true
-- swipe:
-    direction: UP
-    duration: 400
+- extendedWaitUntil:
+    visible: "zz-never-zz"
+    timeout: 15000
     optional: true
-- waitForAnimationToEnd
 - takeScreenshot: shots/08b-web-login
 # 6) Account
 - stopApp
