@@ -1,0 +1,142 @@
+name: Native app
+on:
+  push:
+    branches: [main]
+    paths: ['native/**', '.github/workflows/native.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: native } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Live API contract test (Salla storefront)
+        run: npx --yes tsx tests/api-contract.ts
+      - name: JS bundles (Android + iOS)
+        run: CI=1 npx expo export --platform android --platform ios --output-dir /tmp/exp
+
+  android:
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 17 }
+      - name: Install + prebuild
+        working-directory: native
+        run: |
+          npm ci
+          CI=1 npx expo prebuild --platform android --no-install --clean
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build release APK + AAB
+        working-directory: native/android
+        run: ./gradlew --no-daemon assembleRelease bundleRelease -PreactNativeArchitectures=x86_64,arm64-v8a
+      - run: ls -la native/android/app/build/outputs/apk/release native/android/app/build/outputs/bundle/release
+      - name: Install Maestro
+        run: |
+          curl -fsSL "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> $GITHUB_PATH
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: E2E on Android 15 emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096M
+          disable-animations: true
+          script: |
+            adb install -r native/android/app/build/outputs/apk/release/app-release.apk
+            sleep 20
+            mkdir -p shots && maestro test native/e2e/flow.yaml --format junit --output shots/report.xml || (adb exec-out screencap -p > shots/fail.png; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt; exit 1)
+            adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt
+      - name: Save results
+        if: always()
+        run: |
+          mkdir -p /tmp/out/android && cp -r shots/* /tmp/out/android/ 2>/dev/null || true
+          cp native/android/app/build/outputs/apk/release/app-release.apk /tmp/out/android/ 2>/dev/null || true
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          for i in 1 2 3; do
+            git fetch -q origin ci-shots && git checkout -q -B ci-shots origin/ci-shots || git checkout -q --orphan ci-shots
+            git rm -rq --cached . >/dev/null 2>&1 || true
+            rm -rf native-android && mkdir -p native-android && cp -r /tmp/out/android/* native-android/ 2>/dev/null || true
+            git add -f native-android && git commit -qm "native android ${{ github.sha }}" && git push -q origin ci-shots && break
+            sleep 7
+          done
+
+  ios:
+    needs: checks
+    runs-on: macos-15
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: Install + prebuild
+        working-directory: native
+        run: |
+          npm ci
+          CI=1 npx expo prebuild --platform ios --clean
+      - name: Build for simulator
+        working-directory: native/ios
+        run: |
+          set -o pipefail
+          xcodebuild -workspace *.xcworkspace -scheme $(ls -d *.xcworkspace | sed 's/.xcworkspace//') -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -5
+      - name: Build for device (compile check, unsigned)
+        working-directory: native/ios
+        run: |
+          set -o pipefail
+          xcodebuild -workspace *.xcworkspace -scheme $(ls -d *.xcworkspace | sed 's/.xcworkspace//') -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -derivedDataPath build-dev CODE_SIGNING_ALLOWED=NO build | tail -5
+      - name: Run on simulator + screenshots
+        run: |
+          set -x
+          xcrun simctl list runtimes
+          DEV=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];c=[(k,x) for k,v in d.items() if 'iOS' in k for x in v if 'Pro Max' in x['name']];c.sort(key=lambda t:t[0]);print(c[-1][1]['udid'])")
+          echo "DEV=$DEV"
+          xcrun simctl boot "$DEV" || true
+          xcrun simctl bootstatus "$DEV" -b || true
+          xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+          APP=$(find native/ios/build/Build/Products -name '*.app' -maxdepth 3 | head -1)
+          xcrun simctl install "$DEV" "$APP"
+          mkdir -p shots
+          xcrun simctl launch "$DEV" com.fasterfollow.app; sleep 30
+          xcrun simctl io "$DEV" screenshot shots/01-home.png
+          xcrun simctl openurl "$DEV" "fasterfollow://category/1248447987?name=%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%86%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D9%85"; sleep 15
+          xcrun simctl io "$DEV" screenshot shots/02-category.png
+          xcrun simctl openurl "$DEV" "fasterfollow://product/448533154"; sleep 15
+          xcrun simctl io "$DEV" screenshot shots/03-product.png
+          xcrun simctl openurl "$DEV" "fasterfollow://categories"; sleep 10
+          xcrun simctl io "$DEV" screenshot shots/04-services.png
+          xcrun simctl openurl "$DEV" "fasterfollow://account"; sleep 6
+          xcrun simctl io "$DEV" screenshot shots/05-account.png
+          xcrun simctl spawn "$DEV" log show --last 5m --predicate 'process CONTAINS "fasterfollow" OR process CONTAINS "FasterFollow"' --style compact | grep -iE "crash|fatal|exception|error" | tail -40 > shots/ios-log.txt || true
+          ls -la shots
+      - name: Save results
+        if: always()
+        run: |
+          mkdir -p /tmp/out/ios && cp -r shots/* /tmp/out/ios/ 2>/dev/null || true
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          for i in 1 2 3; do
+            git fetch -q origin ci-shots && git checkout -q -B ci-shots origin/ci-shots || git checkout -q --orphan ci-shots
+            git rm -rq --cached . >/dev/null 2>&1 || true
+            rm -rf native-ios && mkdir -p native-ios && cp -r /tmp/out/ios/* native-ios/ 2>/dev/null || true
+            git add -f native-ios && git commit -qm "native ios ${{ github.sha }}" && git push -q origin ci-shots && break
+            sleep 9
+          done
