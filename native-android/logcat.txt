@@ -1,0 +1,100 @@
+12-01 17:29:16.062  4690  4742 I ReactNativeJS: Running "main"
+12-01 17:29:16.517  4690  4771 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-01 17:29:16.531  4690  4771 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Y9nPE2QpAT21GE8llKE73g==/com.google.android.webview-lWRy7PEr-x8_yW0BUk2MBQ==/WebViewGoogle.apk): ok
+12-01 17:29:16.543  4690  4785 I chromium: [1201/172916.540264:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-01 17:29:16.543  4690  4785 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.fasterfollow.app/app_webview/variations_seed_new"
+12-01 17:29:16.543  4690  4785 I chromium: [1201/172916.543649:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-01 17:29:16.543  4690  4785 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.fasterfollow.app/app_webview/variations_seed"
+12-01 17:29:16.544  4690  4786 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+12-01 17:29:16.635  4690  4771 I cr_LibraryLoader: Successfully loaded native library
+12-01 17:29:16.657  4690  4771 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-01 17:29:17.990  2736  2867 I cr_VariationsUtils: Throttling seed download job
+12-01 17:29:17.990  2736  2867 I cr_VariationsUtils: Writing new seed to app's data directory
+12-01 17:29:28.189  3392  3537 D dasx    : Starting download: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif
+12-01 17:29:28.189  3392  3537 V dasx    : Is http uri, downloading (uri: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif)
+12-01 17:29:31.802  4944  4964 I ReactNativeJS: Running "main"
+12-01 17:29:31.931  4944  4977 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-01 17:29:31.936  4944  4977 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Y9nPE2QpAT21GE8llKE73g==/com.google.android.webview-lWRy7PEr-x8_yW0BUk2MBQ==/WebViewGoogle.apk): ok
+12-01 17:29:31.945  4944  4979 I cr_LibraryLoader: Successfully loaded native library
+12-01 17:29:31.945  4944  4979 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-01 17:29:55.681   579   683 D ActivityManager: freezing 2793 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-01 17:30:22.145   579  2349 D ActivityManager: sync unfroze 2793 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 6
+12-01 17:30:22.195   579   602 W ProcessStats: Tracking association SourceState{37ae468 com.google.android.googlequicksearchbox:search/10144 BTop #6342} whose proc state 2 is better than process ProcessState{57b0339 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/10144 pkg=com.google.android.googlequicksearchbox} proc state 14 (0 skipped)
+12-01 17:30:23.190  5253  5273 I ReactNativeJS: Running "main"
+12-01 17:30:23.298  5253  5287 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-01 17:30:23.305  5253  5287 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Y9nPE2QpAT21GE8llKE73g==/com.google.android.webview-lWRy7PEr-x8_yW0BUk2MBQ==/WebViewGoogle.apk): ok
+12-01 17:30:23.309  5253  5295 I chromium: [1201/173023.308816:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-01 17:30:23.310  5253  5295 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.fasterfollow.app/app_webview/variations_seed_new"
+12-01 17:30:23.314  5253  5287 I cr_LibraryLoader: Successfully loaded native library
+12-01 17:30:23.314  5253  5287 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-01 17:30:33.856   579   683 D ActivityManager: freezing 2793 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-01 17:30:41.260  5253  5253 I cr_VariationsUtils: Loaded seed with age 124s
+12-01 17:30:41.260  5253  5253 I cr_CombinedPProvider: #registerProvider() provider:WV.V7@6f9da1c isPolicyCacheEnabled:false policyProvidersSize:0
+12-01 17:30:41.261  5253  5253 I cr_PolicyProvider: #setManagerAndSource() 0
+12-01 17:30:41.268  5253  5253 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-01 17:30:41.268  5253  5253 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-01 17:30:41.268  5253  5253 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-01 17:30:41.268  5253  5253 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-01 17:30:41.268  5253  5253 I cr_CombinedPProvider: #flushPolicies()
+12-01 17:30:41.281   579   661 I ActivityManager: Start proc 5350:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.fasterfollow.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-01 17:30:41.297  5350  5350 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-01 17:30:41.305  5350  5350 I cr_ChildProcessService: Creating new ChildProcessService pid=5350
+12-01 17:30:41.343  5253  5368 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-01 17:30:41.343  5253  5368 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-01 17:30:41.349  5350  5374 I cr_LibraryLoader: Successfully loaded native library
+12-01 17:30:41.350  5350  5374 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+12-01 17:30:41.363  5350  5374 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-01 17:30:42.044  5253  5253 I cr_A11yState: Enabled accessibility services list updated.
+12-01 17:30:42.052  5253  5253 I cr_A11yState: Informing listeners of changes.
+12-01 17:30:42.052  5253  5253 I cr_A11yState: New AccessibilityState: State{isScreenReaderEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isSpokenFeedbackServicePresent=false, isTextShowPasswordEnabled=true, isOnlyPasswordManagersEnabled=false}
+12-01 17:30:42.991  5253  5273 I ReactNativeJS: '[weblogin] start', 'https://fasterfollow.com/'
+12-01 17:30:43.569  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.574  5253  5273 I ReactNativeJS: '[weblogin] start', 'https://fasterfollow.com/'
+12-01 17:30:43.574  5253  5273 I ReactNativeJS: '[weblogin] end', 'https://fasterfollow.com/', 'فاستر فولو | أسرع متجر متابعين تيك توك وانستقرام وسناب'
+12-01 17:30:43.575  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.576  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.576  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.604  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.604  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.614  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.616  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.616  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.699  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.739  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.742  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.743  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.760  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.760  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.798  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.808  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.811  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.812  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.839  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.854  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.859  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:43.863  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:44.241  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:44.241  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:44.255  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:44.258  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:44.258  5350  5374 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-01 17:30:45.561  5350  5350 I cr_ChildProcessService: Destroying ChildProcessService pid=5350
+12-01 17:30:45.561   579  1090 I ActivityManager: Killing 5350:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a209i1 (adj 0): isolated not needed
+12-01 17:30:45.600   579   675 D ActivityManager: sync unfroze 2793 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 6
+12-01 17:30:46.859  5501  5522 I ReactNativeJS: Running "main"
+12-01 17:30:47.001  5501  5538 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-01 17:30:47.007  5501  5538 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Y9nPE2QpAT21GE8llKE73g==/com.google.android.webview-lWRy7PEr-x8_yW0BUk2MBQ==/WebViewGoogle.apk): ok
+12-01 17:30:47.009  5501  5544 I chromium: [1201/173047.009609:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-01 17:30:47.010  5501  5544 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.fasterfollow.app/app_webview/variations_seed_new"
+12-01 17:30:47.015  5501  5538 I cr_LibraryLoader: Successfully loaded native library
+12-01 17:30:47.016  5501  5538 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-01 17:31:00.923  5649  5668 I ReactNativeJS: Running "main"
+12-01 17:31:01.097  5649  5687 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-01 17:31:01.128  5649  5687 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Y9nPE2QpAT21GE8llKE73g==/com.google.android.webview-lWRy7PEr-x8_yW0BUk2MBQ==/WebViewGoogle.apk): ok
+12-01 17:31:01.131  5649  5691 I chromium: [1201/173101.130995:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-01 17:31:01.131  5649  5691 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.fasterfollow.app/app_webview/variations_seed_new"
+12-01 17:31:01.158  5649  5687 I cr_LibraryLoader: Successfully loaded native library
+12-01 17:31:01.158  5649  5687 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-01 17:31:11.160   579   683 D ActivityManager: freezing 2793 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-01 17:31:27.168  4475  4475 I AndroidRuntime: VM exiting with result code 0.
+12-01 17:31:27.779   579  1274 D ActivityManager: sync unfroze 2793 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 6
