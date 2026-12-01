@@ -74,6 +74,8 @@ export default function Home() {
 
         <Pressable
           onPress={() => router.push('/search')}
+          testID="home-search"
+          accessibilityLabel="ابحث عن خدمة"
           accessibilityRole="search"
           style={{ marginTop: 16, height: 50, borderRadius: 14, backgroundColor: c.card, borderWidth: 1, borderColor: c.border, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14, gap: 10 }}
         >

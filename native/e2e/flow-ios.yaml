@@ -99,7 +99,8 @@ appId: com.fasterfollow.app
 # 7) Search
 - tapOn:
     id: "tab-home"
-- tapOn: "ابحث: متابعين، لايكات، مشاهدات…"
+- tapOn:
+    id: "home-search"
 - extendedWaitUntil:
     visible:
       id: "search-input"
