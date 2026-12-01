@@ -21,6 +21,10 @@ appId: com.fasterfollow.app
 # 3) Services tab
 - stopApp
 - launchApp
+- extendedWaitUntil:
+    visible: "وش تبي تكبّر اليوم؟"
+    timeout: 40000
+- waitForAnimationToEnd
 - tapOn:
     id: "tab-services"
 - extendedWaitUntil:
@@ -60,6 +64,10 @@ appId: com.fasterfollow.app
 # 5) Cart -> checkout requires login
 - stopApp
 - launchApp
+- extendedWaitUntil:
+    visible: "وش تبي تكبّر اليوم؟"
+    timeout: 40000
+- waitForAnimationToEnd
 - tapOn:
     id: "tab-cart"
 - extendedWaitUntil:
@@ -78,6 +86,10 @@ appId: com.fasterfollow.app
 # 6) Account
 - stopApp
 - launchApp
+- extendedWaitUntil:
+    visible: "وش تبي تكبّر اليوم؟"
+    timeout: 40000
+- waitForAnimationToEnd
 - tapOn:
     id: "tab-account"
 - extendedWaitUntil:
