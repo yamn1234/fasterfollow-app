@@ -1,0 +1,86 @@
+appId: com.fasterfollow.app
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "وش تبي تكبّر اليوم؟"
+    timeout: 40000
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "الأكثر طلباً"
+    timeout: 20000
+- takeScreenshot: shots/01-home
+- openLink: "fasterfollow://category/1832009303?name=%D8%AA%D9%8A%D9%83%20%D8%AA%D9%88%D9%83"
+- tapOn:
+    text: "Open"
+    optional: true
+- extendedWaitUntil:
+    visible: ".*ر\\.س.*"
+    timeout: 30000
+- takeScreenshot: shots/02-category
+- openLink: "fasterfollow://categories"
+- tapOn:
+    text: "Open"
+    optional: true
+- extendedWaitUntil:
+    visible: "خدمات انستقرام"
+    timeout: 30000
+- takeScreenshot: shots/03-services
+- openLink: "fasterfollow://product/448533154"
+- tapOn:
+    text: "Open"
+    optional: true
+- extendedWaitUntil:
+    visible:
+      id: "opt-518915100-1714411335"
+    timeout: 40000
+- takeScreenshot: shots/04-product
+- tapOn:
+    id: "opt-518915100-1714411335"
+- scrollUntilVisible:
+    element:
+      id: "input-1371452788"
+    direction: DOWN
+- tapOn:
+    id: "input-1371452788"
+- inputText: "https://www.tiktok.com/@fasterfollow/video/7300000000000000000"
+- hideKeyboard
+- takeScreenshot: shots/05-product-filled
+- tapOn:
+    id: "add-to-cart"
+- extendedWaitUntil:
+    visible: "تمت الإضافة للسلة"
+    timeout: 30000
+- tapOn: "عرض السلة"
+- extendedWaitUntil:
+    visible: "الإجمالي"
+    timeout: 30000
+- assertVisible: ".*15.*"
+- takeScreenshot: shots/06-cart
+- tapOn:
+    id: "checkout-btn"
+- extendedWaitUntil:
+    visible: "أرسل رمز التحقق"
+    timeout: 20000
+- takeScreenshot: shots/07-login
+- tapOn: "رقم الجوال"
+- takeScreenshot: shots/08-login-mobile
+- openLink: "fasterfollow://account"
+- tapOn:
+    text: "Open"
+    optional: true
+- extendedWaitUntil:
+    visible: "سياسة الخصوصية"
+    timeout: 10000
+- takeScreenshot: shots/09-account
+- openLink: "fasterfollow://search"
+- tapOn:
+    text: "Open"
+    optional: true
+- tapOn:
+    id: "search-input"
+- inputText: "مشاهدات"
+- extendedWaitUntil:
+    visible: ".*مشاهدات.*ر\\.س.*|.*ر\\.س.*"
+    timeout: 30000
+- takeScreenshot: shots/10-search

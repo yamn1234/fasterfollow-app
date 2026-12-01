@@ -6,6 +6,13 @@ import { Ionicons } from '@expo/vector-icons';
 import { T, Loading, ErrorView } from '../../components/ui';
 import { useTheme } from '../../lib/theme';
 import * as api from '../../lib/api';
+import { PLATFORMS } from '../../lib/platforms';
+
+const ORDER = PLATFORMS.map((p) => p.categoryId);
+const rank = (c: api.Category) => {
+  const i = ORDER.indexOf(Number(c.id_));
+  return i === -1 ? 999 : i;
+};
 
 export default function Categories() {
   const { c } = useTheme();
@@ -17,7 +24,8 @@ export default function Categories() {
   const load = useCallback(async () => {
     setErr(null);
     try {
-      setCats(await api.getCategories());
+      const all = await api.getCategories();
+      setCats([...all].sort((a, b) => rank(a) - rank(b)));
     } catch (e: any) {
       setErr(e.message);
     }

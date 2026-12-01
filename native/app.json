@@ -6,7 +6,7 @@
     "version": "3.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "dark",
     "backgroundColor": "#0B0B0C",
     "ios": {
       "bundleIdentifier": "com.fasterfollow.app",
