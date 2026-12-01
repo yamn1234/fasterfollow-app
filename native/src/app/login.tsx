@@ -6,14 +6,9 @@ import { T, Button } from '../components/ui';
 import { font, useTheme } from '../lib/theme';
 import { useAuth } from '../lib/store';
 import * as api from '../lib/api';
+import { tokenFrom } from '../lib/auth-parse';
 
 type Step = 'id' | 'code' | 'register';
-
-function tokenFrom(r: any): string | null {
-  const d = r?.data ?? r;
-  const t = d?.token ?? d?.access_token ?? d?.data?.token;
-  return typeof t === 'string' ? t : t?.access_token ?? t?.token ?? null;
-}
 
 export default function Login() {
   const { c } = useTheme();
@@ -142,7 +137,7 @@ export default function Login() {
             )}
             {type === 'mobile' ? (
               <T size={12} color={c.muted}>
-                رسالة الرمز توصل للأرقام السعودية. لو رقمك من دولة ثانية، ادخل بالبريد الإلكتروني.
+                رسالة الرمز توصل للأرقام السعودية وأنت داخل السعودية فقط. لو أنت مسافر أو رقمك من دولة ثانية، ادخل بالبريد الإلكتروني.
               </T>
             ) : null}
             <Button title="أرسل رمز التحقق" onPress={send} loading={busy} />
