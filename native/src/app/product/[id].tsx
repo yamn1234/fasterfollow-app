@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Alert, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Alert, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, useWindowDimensions, View } from 'react-native';
 import { Stack, router, useLocalSearchParams } from 'expo-router';
 import { Image } from 'expo-image';
 import { Ionicons } from '@expo/vector-icons';
@@ -297,7 +297,7 @@ export default function ProductScreen() {
       </ScrollView>
 
       <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: 12, paddingBottom: Math.max(insets.bottom, 12), backgroundColor: c.tabBar, borderTopWidth: 1, borderTopColor: c.border, flexDirection: 'row', gap: 10, alignItems: 'center' }}>
-        <View style={{ minWidth: 92 }}>
+        <View style={{ minWidth: 78 }}>
           <T size={12} color={c.muted}>
             الإجمالي
           </T>
@@ -305,16 +305,20 @@ export default function ProductScreen() {
             {price(unit * qty)}
           </T>
         </View>
-        <Button testID="buy-now" title="اطلب الآن" onPress={() => add('buy')} loading={busy === 'buy'} disabled={!!busy || p.is_out_of_stock} style={{ flex: 1 }} />
         <Pressable
           testID="add-to-cart"
+          accessibilityRole="button"
           accessibilityLabel="أضف للسلة"
           onPress={() => add('add')}
           disabled={!!busy || p.is_out_of_stock}
-          style={{ width: 52, height: 52, borderRadius: 14, borderWidth: 1, borderColor: c.border, alignItems: 'center', justifyContent: 'center', backgroundColor: c.card }}
+          style={({ pressed }) => ({ flex: 1, height: 52, borderRadius: 14, borderWidth: 1.5, borderColor: c.gold, flexDirection: 'row', gap: 6, alignItems: 'center', justifyContent: 'center', backgroundColor: c.card, opacity: busy || p.is_out_of_stock ? 0.5 : pressed ? 0.85 : 1 })}
         >
-          <Ionicons name="bag-add-outline" size={22} color={c.text} />
+          {busy === 'add' ? <ActivityIndicator color={c.gold} /> : <Ionicons name="bag-add" size={20} color={c.gold} />}
+          <T w="bold" color={c.gold}>
+            أضف للسلة
+          </T>
         </Pressable>
+        <Button testID="buy-now" title="اطلب الآن" onPress={() => add('buy')} loading={busy === 'buy'} disabled={!!busy || p.is_out_of_stock} style={{ flex: 1 }} />
       </View>
     </KeyboardAvoidingView>
   );

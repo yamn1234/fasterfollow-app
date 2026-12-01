@@ -2,13 +2,12 @@ import React from 'react';
 import { Alert, Linking, Pressable, ScrollView, Switch, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
-import * as WebBrowser from 'expo-web-browser';
 import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
 import { T, Button, Card } from '../../components/ui';
 import { useTheme } from '../../lib/theme';
 import { useAuth } from '../../lib/store';
-import { PRIVACY_URL, REFUND_URL, SUPPORT_EMAIL, SUPPORT_WHATSAPP, TERMS_URL } from '../../lib/config';
+import { PAGES, SUPPORT_EMAIL, SUPPORT_WHATSAPP } from '../../lib/config';
 
 function Row({ icon, title, onPress, right, danger }: { icon: any; title: string; onPress?: () => void; right?: React.ReactNode; danger?: boolean }) {
   const { c } = useTheme();
@@ -28,7 +27,6 @@ function Row({ icon, title, onPress, right, danger }: { icon: any; title: string
 export default function Account() {
   const { c, mode, toggle } = useTheme();
   const { loggedIn, user, signOut } = useAuth();
-  const open = (u: string) => WebBrowser.openBrowserAsync(u, { toolbarColor: c.bg, controlsColor: c.gold }).catch(() => Linking.openURL(u));
   const name = [user?.first_name, user?.last_name].filter(Boolean).join(' ');
 
   return (
@@ -71,9 +69,9 @@ export default function Account() {
         </Card>
 
         <Card style={{ paddingVertical: 4 }}>
-          <Row icon="shield-checkmark-outline" title="سياسة الخصوصية" onPress={() => open(PRIVACY_URL)} />
-          <Row icon="document-text-outline" title="شروط الاستخدام" onPress={() => open(TERMS_URL)} />
-          <Row icon="return-down-back-outline" title="سياسة الاسترجاع" onPress={() => open(REFUND_URL)} />
+          <Row icon="shield-checkmark-outline" title="سياسة الخصوصية" onPress={() => router.push({ pathname: '/page/[id]', params: { id: PAGES.privacy, title: 'سياسة الخصوصية' } })} />
+          <Row icon="document-text-outline" title="شروط الاستخدام" onPress={() => router.push({ pathname: '/page/[id]', params: { id: PAGES.terms, title: 'شروط الاستخدام' } })} />
+          <Row icon="return-down-back-outline" title="سياسة الاسترجاع" onPress={() => router.push({ pathname: '/page/[id]', params: { id: PAGES.refund, title: 'سياسة الاسترجاع' } })} />
         </Card>
 
         {loggedIn ? (

@@ -20,7 +20,7 @@ jobs:
       - name: Lint
         run: npx eslint src
       - name: Live API contract test (Salla storefront)
-        run: npx --yes tsx tests/auth-parse.test.ts && npx --yes tsx tests/api-contract.ts
+        run: npx --yes tsx tests/auth-parse.test.ts && npx --yes tsx tests/checkout-urls.test.ts && npx --yes tsx tests/api-contract.ts
       - name: JS bundles (Android + iOS)
         run: CI=1 npx expo export --platform android --platform ios --output-dir /tmp/exp
 

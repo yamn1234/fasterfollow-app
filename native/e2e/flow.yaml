@@ -144,6 +144,22 @@ appId: com.fasterfollow.app
     visible: "سياسة الخصوصية"
     timeout: 10000
 - takeScreenshot: shots/09-account
+- tapOn: "سياسة الخصوصية"
+- extendedWaitUntil:
+    visible: ".*(الخصوصية|بيانات|معلومات).*"
+    timeout: 20000
+- takeScreenshot: shots/09c-privacy
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "وش تبي تكبّر اليوم؟"
+    timeout: 40000
+- waitForAnimationToEnd
+- tapOn:
+    id: "tab-account"
+- extendedWaitUntil:
+    visible: "سياسة الخصوصية"
+    timeout: 10000
 # 6b) Secure storage persists across relaunch (theme switch -> light)
 - tapOn: "الوضع الداكن"
 - extendedWaitUntil:

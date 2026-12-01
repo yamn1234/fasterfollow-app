@@ -10,6 +10,10 @@ function ok(cond: any, msg: string) {
 }
 
 (async () => {
+  for (const id of ['1890006248', '651826671', '1583532397']) {
+    const pg = await api.getPage(id);
+    ok(pg && pg.name && (pg.content || '').length > 300, `store page ${id} (${pg?.name}) loads natively`);
+  }
   const cats = await api.getCategories();
   ok(cats.length > 5, `categories loaded (${cats.length})`);
   const tiktok = await api.getProducts({ categoryId: 1832009303, perPage: 5 });

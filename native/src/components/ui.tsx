@@ -6,6 +6,7 @@ import { router } from 'expo-router';
 import { font, useTheme } from '../lib/theme';
 import { price } from '../lib/format';
 import type { ProductCard as P } from '../lib/api';
+import { prefetchProduct } from '../lib/api';
 
 type TP = TextProps & { w?: keyof typeof font; size?: number; color?: string; style?: StyleProp<TextStyle> };
 export function T({ w = 'regular', size = 15, color, style, ...rest }: TP) {
@@ -121,10 +122,11 @@ export function ProductTile({ p, width }: { p: P; width: number }) {
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`${p.name}، ${pr.from ? 'يبدأ من ' : ''}${price(pr.now)}`}
+      onPressIn={() => prefetchProduct(p.id)}
       onPress={() => router.push({ pathname: '/product/[id]', params: { id: String(p.id), name: p.name } })}
       style={({ pressed }) => ({ width, backgroundColor: c.card, borderRadius: 18, overflow: 'hidden', borderWidth: StyleSheet.hairlineWidth, borderColor: c.border, opacity: pressed ? 0.9 : 1 })}
     >
-      <Image source={p.image?.url ? { uri: p.image.url } : undefined} style={{ width: '100%', aspectRatio: 1, backgroundColor: c.card2 }} contentFit="cover" transition={150} recyclingKey={String(p.id)} />
+      <Image source={p.image?.url ? { uri: p.image.url } : undefined} style={{ width: '100%', aspectRatio: 1, backgroundColor: c.card2 }} contentFit="cover" cachePolicy="memory-disk" transition={150} recyclingKey={String(p.id)} />
       <View style={{ padding: 10, gap: 4 }}>
         <T w="semibold" size={13} numberOfLines={2} style={{ minHeight: 40, lineHeight: 20 }}>
           {p.name}

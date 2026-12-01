@@ -1,4 +1,5 @@
 import { API, STORE_ID } from './config';
+import { cached, prefetch } from './cache';
 
 /** Salla storefront API client (the same public API the store website uses). */
 
@@ -162,8 +163,10 @@ export const amount = (m: any): number => (m == null ? 0 : typeof m === 'number'
 
 /* ---------------- catalog ---------------- */
 export async function getCategories(): Promise<Category[]> {
-  const r = await request<{ data: Category[] }>('products/categories');
-  return r.data ?? [];
+  return cached('cats', async () => {
+    const r = await request<{ data: Category[] }>('products/categories');
+    return r.data ?? [];
+  });
 }
 
 export type Page<T> = { items: T[]; next: string | null };
@@ -178,13 +181,31 @@ export async function getProducts(params: { categoryId?: number | string; search
     else q.push(`source=${params.source ?? 'latest'}`);
     path = `products?${q.join('&')}`;
   }
-  const r = await request<{ data: ProductCard[]; cursor?: { next?: string | null } }>(path);
-  return { items: r.data ?? [], next: r.cursor?.next || null };
+  const fetchPage = async () => {
+    const r = await request<{ data: ProductCard[]; cursor?: { next?: string | null } }>(path);
+    return { items: r.data ?? [], next: r.cursor?.next || null };
+  };
+  return params.search ? fetchPage() : cached('pl:' + path, fetchPage);
 }
 
-export async function getProduct(id: string | number): Promise<ProductDetails> {
+const productLoader = (id: string | number) => async () => {
   const r = await request<{ data: ProductDetails }>(`products/${id}/details?with[]=options&with[]=images&with[]=category`);
   return r.data;
+};
+export async function getProduct(id: string | number): Promise<ProductDetails> {
+  return cached('p:' + id, productLoader(id));
+}
+export function prefetchProduct(id: string | number) {
+  prefetch('p:' + id, productLoader(id));
+}
+
+/* ---------------- store pages (privacy, terms, refund) ---------------- */
+export type StorePage = { id: number; name: string; content: string };
+export async function getPage(id: string | number): Promise<StorePage> {
+  return cached('pg:' + id, async () => {
+    const r = await request<{ data: StorePage }>(`pages/${id}`);
+    return r.data;
+  });
 }
 
 /* ---------------- cart ---------------- */
