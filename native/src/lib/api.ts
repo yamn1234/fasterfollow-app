@@ -33,10 +33,23 @@ export function setUnauthorizedHandler(fn: () => void) {
 
 type Body = Record<string, string | number | boolean | null | undefined>;
 
-export async function request<T = any>(
-  path: string,
-  opts: { method?: string; form?: Body; json?: any; auth?: boolean; timeoutMs?: number } = {}
-): Promise<T> {
+type ReqOpts = { method?: string; form?: Body; json?: any; auth?: boolean; timeoutMs?: number };
+
+/** Reads (GET) retry twice on network drops, rate limits and server errors; writes never repeat. */
+export async function request<T = any>(path: string, opts: ReqOpts = {}): Promise<T> {
+  const isGet = (opts.method ?? 'GET').toUpperCase() === 'GET';
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await requestOnce<T>(path, opts);
+    } catch (e: any) {
+      const retryable = e instanceof ApiError && (e.status === 0 || e.status === 429 || e.status >= 500);
+      if (!isGet || !retryable || attempt >= 2) throw e;
+      await new Promise((r) => setTimeout(r, attempt === 0 ? 700 : 1800));
+    }
+  }
+}
+
+async function requestOnce<T = any>(path: string, opts: ReqOpts): Promise<T> {
   const headers: Record<string, string> = {
     'Store-Identifier': STORE_ID,
     Accept: 'application/json',
