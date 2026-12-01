@@ -13,7 +13,7 @@ import { PRIVACY_URL, REFUND_URL, SUPPORT_EMAIL, SUPPORT_WHATSAPP, TERMS_URL } f
 function Row({ icon, title, onPress, right, danger }: { icon: any; title: string; onPress?: () => void; right?: React.ReactNode; danger?: boolean }) {
   const { c } = useTheme();
   return (
-    <Pressable onPress={onPress} disabled={!onPress} accessibilityRole="button" style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 14, opacity: pressed ? 0.7 : 1 })}>
+    <Pressable onPress={onPress} disabled={!onPress} accessibilityRole="button" accessibilityLabel={title} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 14, opacity: pressed ? 0.7 : 1 })}>
       <View style={{ width: 36, height: 36, borderRadius: 11, backgroundColor: c.card2, alignItems: 'center', justifyContent: 'center' }}>
         <Ionicons name={icon} size={19} color={danger ? c.danger : c.gold} />
       </View>
