@@ -30,6 +30,8 @@ export default function WebLogin() {
   const { c } = useTheme();
   const { signIn } = useAuth();
   const [loading, setLoading] = useState(true);
+  const [failed, setFailed] = useState<string | null>(null);
+  const [key, setKey] = useState(0);
   const done = useRef(false);
 
   const onMessage = async (e: WebViewMessageEvent) => {
@@ -49,15 +51,35 @@ export default function WebLogin() {
   return (
     <View style={{ flex: 1, backgroundColor: c.bg }}>
       <WebView
+        key={key}
+        onError={(e) => {
+          console.log('[weblogin] error', e.nativeEvent.code, e.nativeEvent.description, e.nativeEvent.url);
+          setFailed(e.nativeEvent.description || 'error');
+        }}
+        onHttpError={(e) => console.log('[weblogin] http', e.nativeEvent.statusCode, e.nativeEvent.url)}
+        onLoadStart={(e) => console.log('[weblogin] start', e.nativeEvent.url)}
+        onRenderProcessGone={() => setKey((k) => k + 1)}
+        onContentProcessDidTerminate={() => setKey((k) => k + 1)}
         source={{ uri: 'https://fasterfollow.com/' }}
         incognito
         injectedJavaScript={BRIDGE}
         onMessage={onMessage}
-        onLoadEnd={() => setLoading(false)}
+        onLoadEnd={(e) => {
+          console.log('[weblogin] end', e.nativeEvent.url, e.nativeEvent.title);
+          setLoading(false);
+        }}
+        javaScriptEnabled
+        domStorageEnabled
         originWhitelist={['https://*']}
         setSupportMultipleWindows={false}
         style={{ flex: 1, backgroundColor: c.bg }}
       />
+      {failed ? (
+        <View style={{ position: 'absolute', inset: 0, alignItems: 'center', justifyContent: 'center', backgroundColor: c.bg, gap: 14, padding: 24 }}>
+          <T color={c.muted} style={{ textAlign: 'center' }}>ما قدرنا نفتح صفحة الدخول. تأكد من الإنترنت وجرّب مرة ثانية.</T>
+          <T w="bold" color={c.gold} onPress={() => { setFailed(null); setLoading(true); setKey((k) => k + 1); }}>إعادة المحاولة</T>
+        </View>
+      ) : null}
       {loading ? (
         <View style={{ position: 'absolute', inset: 0, alignItems: 'center', justifyContent: 'center', backgroundColor: c.bg, gap: 12 }}>
           <ActivityIndicator color={c.gold} size="large" />

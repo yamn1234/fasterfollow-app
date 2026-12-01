@@ -74,14 +74,14 @@ jobs:
             adb install -r /tmp/app-e2e.apk
             sleep 20
             adb shell settings put global hide_error_dialogs 1 || true; adb shell am force-stop com.google.android.apps.nexuslauncher || true
-            mkdir -p shots && maestro test native/e2e/flow.yaml --format junit --output shots/report.xml --debug-output shots/debug || (adb exec-out screencap -p > shots/fail.png; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt; exit 1)
-            adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime" | tail -80 > shots/logcat.txt
+            mkdir -p shots && maestro test native/e2e/flow.yaml --format junit --output shots/report.xml --debug-output shots/debug || (adb exec-out screencap -p > shots/fail.png; adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime|chromium|cr_" | tail -200 > shots/logcat.txt; exit 1)
+            adb logcat -d | grep -E "ReactNativeJS|AndroidRuntime|chromium|cr_" | tail -200 > shots/logcat.txt
       - name: Save results
         if: always()
         run: |
           mkdir -p /tmp/out/android && cp -r shots/* /tmp/out/android/ 2>/dev/null || true
           cp -r native/e2e/shots/* /tmp/out/android/ 2>/dev/null || true
-          find "$GITHUB_WORKSPACE" "$HOME/.maestro" /tmp -path /tmp/out -prune -o -name '[01][0-9]-*.png' -print 2>/dev/null | tee /tmp/found-android.txt | xargs -I{} cp {} /tmp/out/android/ 2>/dev/null || true
+          find "$GITHUB_WORKSPACE" "$HOME/.maestro" /tmp -path /tmp/out -prune -o -name '[01][0-9]*-*.png' -print 2>/dev/null | tee /tmp/found-android.txt | xargs -I{} cp {} /tmp/out/android/ 2>/dev/null || true
           cp /tmp/found-android.txt /tmp/out/android/ 2>/dev/null || true
           find /tmp/out/android -name '*.mp4' -delete; find /tmp/out/android/debug -name '*.png' -size +3M -delete 2>/dev/null || true
           ls /tmp/out/android || true
@@ -183,7 +183,7 @@ jobs:
         run: |
           mkdir -p /tmp/out/ios && cp -r shots/* /tmp/out/ios/ 2>/dev/null || true
           cp -r native/e2e/shots/* /tmp/out/ios/ 2>/dev/null || true
-          find "$GITHUB_WORKSPACE" "$HOME/.maestro" /tmp -path /tmp/out -prune -o -name '[01][0-9]-*.png' -print 2>/dev/null | tee /tmp/found-ios.txt | xargs -I{} cp {} /tmp/out/ios/ 2>/dev/null || true
+          find "$GITHUB_WORKSPACE" "$HOME/.maestro" /tmp -path /tmp/out -prune -o -name '[01][0-9]*-*.png' -print 2>/dev/null | tee /tmp/found-ios.txt | xargs -I{} cp {} /tmp/out/ios/ 2>/dev/null || true
           cp /tmp/found-ios.txt /tmp/out/ios/ 2>/dev/null || true
           find /tmp/out/ios -name '*.mp4' -delete; find /tmp/out/ios/debug -name '*.png' -size +3M -delete 2>/dev/null || true
           ls /tmp/out/ios || true
