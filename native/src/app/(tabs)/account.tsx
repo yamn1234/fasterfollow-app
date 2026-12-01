@@ -67,7 +67,7 @@ export default function Account() {
           {loggedIn ? <Row icon="receipt-outline" title="طلباتي" onPress={() => router.push('/orders')} /> : null}
           <Row icon="logo-whatsapp" title="الدعم الفني (واتساب)" onPress={() => Linking.openURL(`https://wa.me/${SUPPORT_WHATSAPP}`)} />
           <Row icon="mail-outline" title={SUPPORT_EMAIL} onPress={() => Linking.openURL(`mailto:${SUPPORT_EMAIL}`)} />
-          <Row icon={mode === 'dark' ? 'moon' : 'sunny'} title="الوضع الداكن" right={<Switch value={mode === 'dark'} onValueChange={toggle} trackColor={{ true: c.gold, false: c.border }} thumbColor="#fff" />} />
+          <Row icon={mode === 'dark' ? 'moon' : 'sunny'} title="الوضع الداكن" right={<Switch testID="theme-switch" value={mode === 'dark'} onValueChange={toggle} trackColor={{ true: c.gold, false: c.border }} thumbColor="#fff" />} />
         </Card>
 
         <Card style={{ paddingVertical: 4 }}>

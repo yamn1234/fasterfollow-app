@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
-import * as SecureStore from 'expo-secure-store';
+import { secureGet, secureSet } from './secure';
 
 export const palette = {
   dark: {
@@ -44,7 +44,7 @@ const ThemeCtx = createContext<Ctx>({ mode: 'dark', c: palette.dark, toggle: () 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [mode, setMode] = useState<'dark' | 'light'>('dark');
   useEffect(() => {
-    SecureStore.getItemAsync('ff_theme').then((v) => v === 'light' && setMode('light')).catch(() => {});
+    secureGet('ff_theme').then((v) => v === 'light' && setMode('light')).catch(() => {});
   }, []);
   const value = useMemo<Ctx>(
     () => ({
@@ -53,7 +53,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       toggle: () => {
         const next = mode === 'dark' ? 'light' : 'dark';
         setMode(next);
-        SecureStore.setItemAsync('ff_theme', next).catch(() => {});
+        secureSet('ff_theme', next).catch(() => {});
       },
     }),
     [mode]

@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import * as SecureStore from 'expo-secure-store';
+import { secureGet, secureSet, secureDel } from './secure';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as api from './api';
 
@@ -24,8 +24,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     api.setToken(null);
     setUser(null);
     setLoggedIn(false);
-    await SecureStore.deleteItemAsync('ff_token').catch(() => {});
-    await SecureStore.deleteItemAsync('ff_cart').catch(() => {});
+    await secureDel('ff_token').catch(() => {});
+    await secureDel('ff_cart').catch(() => {});
   }, []);
 
   const refreshUser = useCallback(async () => {
@@ -40,7 +40,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const signIn = useCallback(
     async (token: string) => {
       api.setToken(token);
-      await SecureStore.setItemAsync('ff_token', token);
+      await secureSet('ff_token', token);
       setLoggedIn(true);
       await refreshUser();
     },
@@ -53,7 +53,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     });
     (async () => {
       try {
-        const t = await SecureStore.getItemAsync('ff_token');
+        const t = await secureGet('ff_token');
         if (t) {
           api.setToken(t);
           setLoggedIn(true);
@@ -111,8 +111,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const persist = async (id: string | null) => {
     idRef.current = id;
     setCartId(id);
-    if (id) await SecureStore.setItemAsync('ff_cart', id).catch(() => {});
-    else await SecureStore.deleteItemAsync('ff_cart').catch(() => {});
+    if (id) await secureSet('ff_cart', id).catch(() => {});
+    else await secureDel('ff_cart').catch(() => {});
   };
 
   const ensureCart = useCallback(async () => {
@@ -171,7 +171,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!ready) return;
     (async () => {
-      const saved = await SecureStore.getItemAsync('ff_cart').catch(() => null);
+      const saved = await secureGet('ff_cart').catch(() => null);
       if (loggedIn) {
         try {
           if (saved) await api.request(`cart/${saved}/assign?merge=1`, { method: 'POST' }).catch(() => {});
