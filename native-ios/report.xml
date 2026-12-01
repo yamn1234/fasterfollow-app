@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="iPhone 17 Pro Max - iOS 26.5 - C7E47F48-6A76-4B9F-AC71-6B8190967A94" tests="1" failures="0" time="98.018" timestamp="2026-12-01T13:53:03">
+    <testcase id="flow-ios" name="flow-ios" classname="flow-ios" file="native/e2e/flow-ios.yaml" time="97.966" timestamp="2026-12-01T13:53:03" status="SUCCESS"/>
+  </testsuite>
+</testsuites>
