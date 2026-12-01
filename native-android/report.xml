@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <testsuites>
-  <testsuite name="Test Suite" device="test" tests="1" failures="0" time="134.149" timestamp="2026-12-01T18:05:44">
-    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="134.094" timestamp="2026-12-01T18:05:44" status="SUCCESS"/>
+  <testsuite name="Test Suite" device="test" tests="1" failures="0" time="145.179" timestamp="2026-12-01T18:51:29">
+    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="145.154" timestamp="2026-12-01T18:51:29" status="SUCCESS"/>
   </testsuite>
 </testsuites>
