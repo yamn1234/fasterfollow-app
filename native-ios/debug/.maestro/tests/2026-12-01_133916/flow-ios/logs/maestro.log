@@ -1,0 +1,236 @@
+13:39:36.644 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Define variables RUNNING
+13:39:36.645 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Define variables COMPLETED
+13:39:36.647 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Apply configuration RUNNING
+13:39:36.648 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Apply configuration COMPLETED
+13:39:36.648 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" with clear state RUNNING
+13:39:36.649 [ INFO] maestro.Maestro.clearAppState$lambda$9: Clearing app state com.fasterfollow.app
+13:39:44.125 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+13:39:44.126 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+13:39:45.015 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" with clear state COMPLETED
+13:39:45.018 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "وش تبي تكبّر اليوم؟" is visible RUNNING
+13:39:48.137 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "وش تبي تكبّر اليوم؟" is visible COMPLETED
+13:39:48.138 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "الأكثر طلباً" is visible RUNNING
+13:39:48.511 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "الأكثر طلباً" is visible COMPLETED
+13:39:48.513 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+13:39:48.524 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+13:39:48.528 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:39:48.528 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:49.269 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:39:49.269 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:49.988 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+13:39:49.988 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/01-home RUNNING
+13:39:49.991 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:39:49.992 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:50.173 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/01-home COMPLETED
+13:39:50.174 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "تيك توك" RUNNING
+13:39:50.438 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=تيك توك, title=, value=, text=, hintText=, resource-id=, bounds=[226,424][319,513], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=226, y=424, width=93, height=89))
+13:39:50.776 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:39:50.782 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (272, 468) using hierarchy based logic for wait
+13:39:50.783 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:39:50.783 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:53.252 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:39:53.252 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "تيك توك" COMPLETED
+13:39:53.253 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "خدمات تيك توك" is visible RUNNING
+13:39:53.546 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "خدمات تيك توك" is visible COMPLETED
+13:39:53.546 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+13:39:53.547 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+13:39:53.547 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:39:53.547 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:53.796 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:39:53.796 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:54.311 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+13:39:54.312 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/02-category RUNNING
+13:39:54.313 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:39:54.313 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:54.502 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/02-category COMPLETED
+13:39:54.502 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Stop com.fasterfollow.app RUNNING
+13:39:54.504 [ INFO] maestro.Maestro.stopApp$lambda$7: Stopping app com.fasterfollow.app
+13:39:55.589 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Stop com.fasterfollow.app COMPLETED
+13:39:55.591 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" RUNNING
+13:39:56.220 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+13:39:56.220 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+13:39:56.611 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" COMPLETED
+13:39:56.612 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: tab-services RUNNING
+13:39:58.571 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=الخدمات, tab, 2 of 4, title=, value=, text=, hintText=, resource-id=tab-services, bounds=[220,873][330,922], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=220, y=873, width=110, height=49))
+13:39:58.875 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:39:58.876 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (275, 897) using hierarchy based logic for wait
+13:39:58.877 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:39:58.877 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:39:59.737 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:39:59.738 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: tab-services COMPLETED
+13:39:59.738 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that ".*خدمات انستقرام.*" is visible RUNNING
+13:39:59.974 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that ".*خدمات انستقرام.*" is visible COMPLETED
+13:39:59.974 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/03-services RUNNING
+13:39:59.975 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:39:59.975 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:00.130 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/03-services COMPLETED
+13:40:00.131 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Open fasterfollow://product/448533154 RUNNING
+13:40:00.134 [ INFO] maestro.Maestro.openLink: Opening link fasterfollow://product/448533154 for app: com.fasterfollow.app with autoVerify config as false
+13:40:01.556 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Open fasterfollow://product/448533154 COMPLETED
+13:40:01.556 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on (Optional) "Open" RUNNING
+13:40:01.843 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=Open, title=, value=, text=, hintText=, resource-id=, bounds=[224,491][364,539], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=224, y=491, width=140, height=48))
+13:40:02.177 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:02.178 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (294, 515) using hierarchy based logic for wait
+13:40:02.179 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:02.179 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:03.502 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:03.502 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on (Optional) "Open" COMPLETED
+13:40:03.502 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that id: opt-518915100-1714411335 is visible RUNNING
+13:40:04.210 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that id: opt-518915100-1714411335 is visible COMPLETED
+13:40:04.210 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Wait for animation to end RUNNING
+13:40:04.211 [ INFO] maestro.Maestro.waitForAnimationToEnd$lambda$54: Waiting for animation to end with timeout 15000
+13:40:04.212 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:04.212 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:04.471 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:04.471 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:05.075 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Wait for animation to end COMPLETED
+13:40:05.075 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/04-product RUNNING
+13:40:05.076 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:40:05.076 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:05.256 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/04-product COMPLETED
+13:40:05.257 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: opt-518915100-1714411335 RUNNING
+13:40:05.488 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=, 1000 لايك تنفيذ فوري, 15 ر.س, title=, value=radio button, unchecked, text=radio button, unchecked, hintText=, resource-id=opt-518915100-1714411335, bounds=[30,727][409,783], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=30, y=727, width=379, height=56))
+13:40:05.834 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:05.836 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (219, 755) using hierarchy based logic for wait
+13:40:05.837 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:05.837 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:06.848 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:06.849 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: opt-518915100-1714411335 COMPLETED
+13:40:06.849 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Scrolling DOWN until id: input-1371452788 is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering enabled RUNNING
+13:40:07.674 [ WARN] maestro.orchestra.Orchestra.scrollUntilVisible: Error: maestro.MaestroException$ElementNotFound: Element not found: Id matching regex: input-1371452788
+13:40:07.686 [ INFO] maestro.Maestro.swipeFromCenter: Swiping UP from center
+13:40:11.473 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Scrolling try count: 0, DeviceWidth: 440, DeviceWidth: 956
+13:40:11.474 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Element bounds: Bounds(x=31, y=663, width=377, height=68)
+13:40:11.474 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Visibility Percent: 1.0
+13:40:11.479 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Command centerElement: ScrollUntilVisibleCommand(selector=ElementSelector(textRegex=null, idRegex=input-1371452788, size=null, below=null, above=null, leftOf=null, rightOf=null, containsChild=null, containsDescendants=null, traits=null, index=null, enabled=null, optional=false, selected=null, checked=null, focused=null, childOf=null, css=null), direction=DOWN, scrollDuration=601, visibilityPercentage=100, timeout=20000, waitToSettleTimeoutMs=null, centerElement=true, originalSpeedValue=40, label=null, optional=false).centerElement
+13:40:11.479 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: visibilityPercentageNormalized: 1.0
+13:40:11.490 [ INFO] maestro.Maestro.swipeFromCenter: Swiping UP from center
+13:40:13.879 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Scrolling try count: 1, DeviceWidth: 440, DeviceWidth: 956
+13:40:13.879 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Element bounds: Bounds(x=31, y=250, width=377, height=68)
+13:40:13.879 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Visibility Percent: 1.0
+13:40:13.879 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: Command centerElement: ScrollUntilVisibleCommand(selector=ElementSelector(textRegex=null, idRegex=input-1371452788, size=null, below=null, above=null, leftOf=null, rightOf=null, containsChild=null, containsDescendants=null, traits=null, index=null, enabled=null, optional=false, selected=null, checked=null, focused=null, childOf=null, css=null), direction=DOWN, scrollDuration=601, visibilityPercentage=100, timeout=20000, waitToSettleTimeoutMs=null, centerElement=true, originalSpeedValue=40, label=null, optional=false).centerElement
+13:40:13.879 [ INFO] maestro.orchestra.Orchestra.scrollUntilVisible: visibilityPercentageNormalized: 1.0
+13:40:13.880 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Scrolling DOWN until id: input-1371452788 is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering enabled COMPLETED
+13:40:13.880 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: input-1371452788 RUNNING
+13:40:14.127 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=https://, title=, value=, text=, hintText=, resource-id=input-1371452788, bounds=[31,250][408,318], enabled=true, focused=false, selected=false, checked=false}, children=[TreeNode(attributes={accessibilityText=شريط تمرير رأسي, صفحة واحدة, title=, value=‏0‎%‎, text=‏0‎%‎, hintText=, resource-id=, bounds=[7,250][37,318], enabled=true, focused=false, selected=false, checked=false}, children=[TreeNode(attributes={accessibilityText=, title=, value=, text=, hintText=, resource-id=, bounds=[34,292][37,315], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false)], clickable=null, enabled=true, focused=false, checked=false, selected=false), TreeNode(attributes={accessibilityText=شريط تمرير أفقي, صفحة واحدة, title=, value=‏100‎%‎, text=‏100‎%‎, hintText=, resource-id=, bounds=[31,285][408,315], enabled=true, focused=false, selected=false, checked=false}, children=[TreeNode(attributes={accessibilityText=, title=, value=, text=, hintText=, resource-id=, bounds=[34,312][405,315], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false)], clickable=null, enabled=true, focused=false, checked=false, selected=false)], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=31, y=250, width=377, height=68))
+13:40:14.721 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via stabilised hierarchy (null settle after a scroll)
+13:40:14.930 [ INFO] maestro.Maestro.refreshElementUntilStable-Hkttul8: Element is still moving (null -> Bounds(x=31, y=250, width=377, height=68)). Waiting for its position to settle.
+13:40:15.295 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (219, 284) using hierarchy based logic for wait
+13:40:15.296 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:15.296 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:16.159 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:16.159 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: input-1371452788 COMPLETED
+13:40:16.160 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Input text https://www.tiktok.com/@fasterfollow/video/7300000000000000000 RUNNING
+13:40:16.161 [ INFO] maestro.Maestro.inputText: Inputting text: https://www.tiktok.com/@fasterfollow/video/7300000000000000000
+13:40:19.578 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Input text https://www.tiktok.com/@fasterfollow/video/7300000000000000000 COMPLETED
+13:40:19.578 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Hide Keyboard RUNNING
+13:40:19.581 [ INFO] maestro.Maestro.hideKeyboard$lambda$13: Hiding Keyboard
+13:40:24.782 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Hide Keyboard COMPLETED
+13:40:24.782 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that ".*tiktok.com.*" is visible RUNNING
+13:40:25.051 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that ".*tiktok.com.*" is visible COMPLETED
+13:40:25.052 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/05-product-filled RUNNING
+13:40:25.052 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:40:25.053 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:25.187 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/05-product-filled COMPLETED
+13:40:25.188 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: add-to-cart RUNNING
+13:40:25.416 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=أضف للسلة, title=, value=, text=, hintText=, resource-id=add-to-cart, bounds=[12,867][64,919], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=12, y=867, width=52, height=52))
+13:40:25.679 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via stabilised hierarchy (null settle after a scroll)
+13:40:25.902 [ INFO] maestro.Maestro.refreshElementUntilStable-Hkttul8: Element is still moving (null -> Bounds(x=12, y=867, width=52, height=52)). Waiting for its position to settle.
+13:40:26.251 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (38, 893) using hierarchy based logic for wait
+13:40:26.252 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:26.252 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:27.066 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:27.066 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: add-to-cart COMPLETED
+13:40:27.066 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "تمت الإضافة للسلة" is visible RUNNING
+13:40:28.660 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "تمت الإضافة للسلة" is visible COMPLETED
+13:40:28.661 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "متابعة التسوق" RUNNING
+13:40:28.906 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=متابعة التسوق, title=, value=, text=, hintText=, resource-id=, bounds=[224,504][364,552], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=224, y=504, width=140, height=48))
+13:40:29.183 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:29.185 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (294, 528) using hierarchy based logic for wait
+13:40:29.185 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:29.186 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:30.329 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:30.330 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "متابعة التسوق" COMPLETED
+13:40:30.330 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Stop com.fasterfollow.app RUNNING
+13:40:30.331 [ INFO] maestro.Maestro.stopApp$lambda$7: Stopping app com.fasterfollow.app
+13:40:31.355 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Stop com.fasterfollow.app COMPLETED
+13:40:31.356 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" RUNNING
+13:40:31.952 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+13:40:31.952 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+13:40:32.260 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" COMPLETED
+13:40:32.261 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: tab-cart RUNNING
+13:40:34.333 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=السلة, tab, 3 of 4, title=, value=, text=, hintText=, resource-id=tab-cart, bounds=[110,873][220,922], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=110, y=873, width=110, height=49))
+13:40:34.667 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:34.669 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (165, 897) using hierarchy based logic for wait
+13:40:34.670 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:34.670 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:35.517 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:35.517 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: tab-cart COMPLETED
+13:40:35.517 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "الإجمالي" is visible RUNNING
+13:40:35.935 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "الإجمالي" is visible COMPLETED
+13:40:35.936 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that ".*15 ر\.س.*" is visible RUNNING
+13:40:36.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that ".*15 ر\.س.*" is visible COMPLETED
+13:40:36.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/06-cart RUNNING
+13:40:36.139 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:40:36.140 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:36.273 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/06-cart COMPLETED
+13:40:36.273 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: checkout-btn RUNNING
+13:40:36.477 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=إتمام الطلب, , title=, value=, text=, hintText=, resource-id=checkout-btn, bounds=[16,427][424,479], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=16, y=427, width=408, height=52))
+13:40:36.754 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:36.755 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (220, 453) using hierarchy based logic for wait
+13:40:36.756 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:36.756 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:38.138 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:38.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: checkout-btn COMPLETED
+13:40:38.139 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "أرسل رمز التحقق" is visible RUNNING
+13:40:38.326 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "أرسل رمز التحقق" is visible COMPLETED
+13:40:38.326 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/07-login RUNNING
+13:40:38.327 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:40:38.328 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:38.450 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/07-login COMPLETED
+13:40:38.450 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "رقم الجوال" RUNNING
+13:40:38.623 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=رقم الجوال, title=, value=, text=, hintText=, resource-id=, bounds=[24,264][220,306], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=24, y=264, width=196, height=42))
+13:40:38.919 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:38.921 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (122, 285) using hierarchy based logic for wait
+13:40:38.922 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:38.922 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:39.797 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:39.798 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "رقم الجوال" COMPLETED
+13:40:39.798 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/08-login-mobile RUNNING
+13:40:39.799 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:40:39.800 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:39.965 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/08-login-mobile COMPLETED
+13:40:39.965 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Stop com.fasterfollow.app RUNNING
+13:40:39.966 [ INFO] maestro.Maestro.stopApp$lambda$7: Stopping app com.fasterfollow.app
+13:40:41.021 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Stop com.fasterfollow.app COMPLETED
+13:40:41.021 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Launch app "com.fasterfollow.app" RUNNING
+13:40:41.542 [ INFO] maestro.Maestro.launchApp$lambda$6: Launching app com.fasterfollow.app
+13:40:41.542 [ INFO] maestro.Maestro.launchApp$lambda$6: Stopping com.fasterfollow.app app during launch
+13:40:41.916 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Launch app "com.fasterfollow.app" COMPLETED
+13:40:41.918 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: tab-account RUNNING
+13:40:43.827 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=حسابي, tab, 4 of 4, title=, value=, text=, hintText=, resource-id=tab-account, bounds=[0,873][110,922], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=0, y=873, width=110, height=49))
+13:40:44.151 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:44.152 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (55, 897) using hierarchy based logic for wait
+13:40:44.153 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:44.153 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:45.197 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:45.197 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: tab-account COMPLETED
+13:40:45.198 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Assert that "سياسة الخصوصية" is visible RUNNING
+13:40:45.389 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Assert that "سياسة الخصوصية" is visible COMPLETED
+13:40:45.389 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Take screenshot shots/09-account RUNNING
+13:40:45.390 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:40:45.390 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:45.522 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Take screenshot shots/09-account COMPLETED
+13:40:45.522 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on id: tab-home RUNNING
+13:40:45.697 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tapping on element:  UiElement(treeNode=TreeNode(attributes={accessibilityText=الرئيسية, tab, 1 of 4, title=, value=, text=, hintText=, resource-id=tab-home, bounds=[330,873][440,922], enabled=true, focused=false, selected=false, checked=false}, children=[], clickable=null, enabled=true, focused=false, checked=false, selected=false), bounds=Bounds(x=330, y=873, width=110, height=49))
+13:40:45.954 [ INFO] maestro.Maestro.tap-HgV9Ck0: Tap aimed via trusted pre-wait hierarchy (null settle, no recent scroll)
+13:40:45.955 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Try tapping at (385, 897) using hierarchy based logic for wait
+13:40:45.956 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to byte array
+13:40:45.956 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:40:46.774 [ INFO] maestro.Maestro.screenshotBasedTap-ogj28Uc: Something have changed in the UI judging by view hierarchy. Proceed.
+13:40:46.774 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on id: tab-home COMPLETED
+13:40:46.774 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandStart: Tap on "ابحث: متابعين، لايكات، مشاهدات…" RUNNING
+13:41:04.098 [ERROR] maestro.orchestra.Orchestra.executeCommands: [Command execution] CommandFailed: Element not found: Text matching regex: ابحث: متابعين، لايكات، مشاهدات…
+13:41:04.462 [ INFO] maestro.Maestro.takeScreenshot: Taking screenshot
+13:41:04.462 [TRACE] maestro.utils.ScreenshotUtils.takeScreenshot: Taking screenshot to output sink
+13:41:04.657 [ INFO] maestro.cli.runner.CliConsoleListener.onCommandFinished: Tap on "ابحث: متابعين، لايكات، مشاهدات…" FAILED
