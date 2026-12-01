@@ -3,20 +3,20 @@ import * as SecureStore from 'expo-secure-store';
 
 export const palette = {
   dark: {
-    bg: '#0B0B0C',
-    card: '#15161A',
-    card2: '#1C1D22',
-    border: '#26282F',
+    bg: '#0D1426',
+    card: '#151D33',
+    card2: '#1B2440',
+    border: '#22304F',
     text: '#FFFFFF',
-    muted: '#A1A1AA',
+    muted: '#9AA3B8',
     gold: '#FFAB01',
-    goldText: '#0B0B0C',
+    goldText: '#0D1426',
     danger: '#F87171',
     success: '#34D399',
-    tabBar: '#101114',
+    tabBar: '#0F1728',
   },
   light: {
-    bg: '#F6F6F8',
+    bg: '#F4F6FB',
     card: '#FFFFFF',
     card2: '#F0F0F3',
     border: '#E4E4E9',

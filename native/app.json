@@ -7,7 +7,7 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "backgroundColor": "#0B0B0C",
+    "backgroundColor": "#0D1426",
     "ios": {
       "bundleIdentifier": "com.fasterfollow.app",
       "buildNumber": "3",
@@ -36,7 +36,7 @@
       "versionCode": 4,
       "adaptiveIcon": {
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundColor": "#0B0B0C",
+        "backgroundColor": "#0D1426",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "permissions": [
@@ -57,7 +57,7 @@
         {
           "image": "./assets/splash-icon.png",
           "imageWidth": 200,
-          "backgroundColor": "#0B0B0C",
+          "backgroundColor": "#0D1426",
           "resizeMode": "contain"
         }
       ],

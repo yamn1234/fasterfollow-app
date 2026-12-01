@@ -14,7 +14,7 @@ appId: com.fasterfollow.app
 # 2) Platform -> category products
 - tapOn: "تيك توك"
 - extendedWaitUntil:
-    visible: ".*ر\\.س.*"
+    visible: "خدمات تيك توك"
     timeout: 30000
 - waitForAnimationToEnd
 - takeScreenshot: shots/02-category

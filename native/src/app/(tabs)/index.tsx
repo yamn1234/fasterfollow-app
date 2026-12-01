@@ -4,13 +4,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { Image } from 'expo-image';
 import * as Clipboard from 'expo-clipboard';
-import { Ionicons, FontAwesome6 } from '@expo/vector-icons';
+import { Ionicons } from '@expo/vector-icons';
+import { PlatformIcon } from '../../components/PlatformIcon';
 import { T, ProductTile, SectionTitle, ErrorView, Loading } from '../../components/ui';
 import { useTheme } from '../../lib/theme';
 import { PLATFORMS } from '../../lib/platforms';
 import * as api from '../../lib/api';
 
-const BRANDS = ['instagram', 'tiktok', 'snapchat', 'youtube', 'x-twitter', 'google', 'facebook', 'telegram', 'whatsapp'];
 
 export default function Home() {
   const { c } = useTheme();
@@ -86,7 +86,7 @@ export default function Home() {
             setCopied(true);
             setTimeout(() => setCopied(false), 2000);
           }}
-          style={{ marginTop: 16, borderRadius: 20, padding: 18, backgroundColor: c.card2, borderWidth: 1, borderColor: c.gold + '55', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}
+          style={{ marginTop: 16, borderRadius: 20, padding: 18, backgroundColor: c.gold + '14', borderWidth: 1, borderColor: c.gold + '55', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}
         >
           <View style={{ flex: 1, gap: 2 }}>
             <T w="black" size={20}>
@@ -110,12 +110,12 @@ export default function Home() {
               key={p.key}
               accessibilityRole="button"
               accessibilityLabel={p.name}
-              onPress={() => router.push({ pathname: '/category/[id]', params: { id: String(p.categoryId), name: p.name } })}
-              style={{ width: pw, alignItems: 'center', gap: 6 }}
+              onPress={() =>
+                p.categoryId === null ? router.navigate('/categories') : router.push({ pathname: '/category/[id]', params: { id: String(p.categoryId), name: p.name } })
+              }
+              style={({ pressed }) => ({ width: pw, alignItems: 'center', gap: 6, opacity: pressed ? 0.75 : 1 })}
             >
-              <View style={{ width: 60, height: 60, borderRadius: 18, backgroundColor: p.bg, alignItems: 'center', justifyContent: 'center', borderWidth: p.bg === '#000000' ? 1 : 0, borderColor: c.border }}>
-                <FontAwesome6 name={p.icon as any} size={26} color={p.fg} brand={BRANDS.includes(p.icon) as any} />
-              </View>
+              <PlatformIcon p={p} border={p.colors[0] === '#111111' ? c.border : undefined} />
               <T w="semibold" size={12} numberOfLines={1} style={{ textAlign: 'center' }}>
                 {p.name}
               </T>
