@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="test" tests="1" failures="1" time="94.079" timestamp="2026-12-01T11:38:36">
+    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="94.005" timestamp="2026-12-01T11:38:36" status="ERROR">
+      <failure>Assertion is false: "خدمات انستقرام" is visible</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
