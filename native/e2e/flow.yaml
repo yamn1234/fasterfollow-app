@@ -44,10 +44,12 @@ appId: com.fasterfollow.app
     element:
       id: "input-1371452788"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "input-1371452788"
 - inputText: "https://www.tiktok.com/@fasterfollow/video/7300000000000000000"
 - hideKeyboard
+- assertVisible: ".*tiktok.com.*"
 - takeScreenshot: shots/05-product-filled
 - tapOn:
     id: "add-to-cart"
