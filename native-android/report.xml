@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <testsuites>
-  <testsuite name="Test Suite" device="test" tests="1" failures="1" time="169.495" timestamp="2026-12-01T21:59:44">
-    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="169.397" timestamp="2026-12-01T21:59:44" status="ERROR">
-      <failure>maestro.android.DeviceServerDiedException: Device server died during 'viewHierarchy' on emulator-5554 (57337ms since last byte, connection age 175710ms): StatusRuntimeException: UNAVAILABLE
+  <testsuite name="Test Suite" device="test" tests="1" failures="1" time="157.435" timestamp="2026-12-09T14:01:23">
+    <testcase id="flow" name="flow" classname="flow" file="native/e2e/flow.yaml" time="157.373" timestamp="2026-12-09T14:01:23" status="ERROR">
+      <failure>maestro.android.DeviceServerDiedException: Device server died during 'viewHierarchy' on emulator-5554 (51210ms since last byte, connection age 161849ms): StatusRuntimeException: UNAVAILABLE
 	at maestro.android.AndroidDeviceConnection.onGrpcDeath(AndroidDeviceConnection.kt:319)
 	at maestro.android.AndroidDeviceConnection.mapTransport(AndroidDeviceConnection.kt:306)
 	at maestro.android.AndroidDeviceConnection.execute(AndroidDeviceConnection.kt:122)
@@ -11,8 +11,8 @@
 	at maestro.utils.Metrics.measured(Metrics.kt:48)
 	at maestro.drivers.AndroidDriver.contentDescriptor(AndroidDriver.kt:328)
 	at maestro.ViewHierarchy$Companion.from-8JJjmZI(ViewHierarchy.kt:29)
-	at maestro.Maestro$findElementWithTimeout$found$1$1.invoke-prqvCes(Maestro.kt:547)
-	at maestro.Maestro$findElementWithTimeout$found$1$1.invoke(Maestro.kt:546)
+	at maestro.Maestro$viewHierarchy$2.invoke-prqvCes(Maestro.kt:535)
+	at maestro.Maestro$viewHierarchy$2.invoke(Maestro.kt:534)
 	at kotlinx.coroutines.InterruptibleKt.runInterruptibleInExpectedContext(Interruptible.kt:48)
 	at kotlinx.coroutines.InterruptibleKt.access$runInterruptibleInExpectedContext(Interruptible.kt:1)
 	at kotlinx.coroutines.InterruptibleKt$runInterruptible$2.invokeSuspend(Interruptible.kt:40)
