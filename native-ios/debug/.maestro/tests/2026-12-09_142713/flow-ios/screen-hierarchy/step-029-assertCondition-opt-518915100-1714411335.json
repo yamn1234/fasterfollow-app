@@ -483,7 +483,7 @@
                                             "selected" : false
                                           }, {
                                             "attributes" : {
-                                              "accessibilityText" : ", 5000 لايك تنفيذ فوري, 45 ر.س",
+                                              "accessibilityText" : ", 5000 لايك تنفيذ فوري, 49 ر.س",
                                               "value" : "radio button, unchecked",
                                               "text" : "radio button, unchecked",
                                               "resource-id" : "opt-518915100-231806273",
@@ -499,7 +499,7 @@
                                             "selected" : false
                                           }, {
                                             "attributes" : {
-                                              "accessibilityText" : ", 10000 لايك تنفيذ فوري, 80 ر.س",
+                                              "accessibilityText" : ", 10000 لايك تنفيذ فوري, 89 ر.س",
                                               "value" : "radio button, unchecked",
                                               "text" : "radio button, unchecked",
                                               "resource-id" : "opt-518915100-916800905",
@@ -864,7 +864,7 @@
           },
           "children" : [ {
             "attributes" : {
-              "accessibilityText" : "10:19 PM",
+              "accessibilityText" : "2:30 PM",
               "bounds" : "[64,22][103,43]",
               "enabled" : "true",
               "focused" : "false",

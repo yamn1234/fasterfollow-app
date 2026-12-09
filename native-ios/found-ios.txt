@@ -1,13 +1,3 @@
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/08b-web-login.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/06-cart.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/01-home.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/05-product-filled.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/09-account.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/07-login.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/09b-light.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/03-services.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/04-product.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/08-login-mobile.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/10-search.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/02-category.png
-/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-01_221246/flow-ios/takeScreenshot/shots/09c-privacy.png
+/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-09_142713/flow-ios/takeScreenshot/shots/01-home.png
+/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-09_142713/flow-ios/takeScreenshot/shots/03-services.png
+/Users/runner/work/fasterfollow-app/fasterfollow-app/shots/debug/.maestro/tests/2026-12-09_142713/flow-ios/takeScreenshot/shots/02-category.png
