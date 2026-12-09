@@ -69,7 +69,7 @@ export default function Account() {
         </Card>
 
         <Card style={{ paddingVertical: 4 }}>
-          <Row icon="shield-checkmark-outline" title="سياسة الخصوصية" onPress={() => router.push({ pathname: '/page/[id]', params: { id: PAGES.privacy, title: 'سياسة الخصوصية' } })} />
+          <Row icon="shield-checkmark-outline" title="سياسة الخصوصية" onPress={() => router.push('/privacy')} />
           <Row icon="document-text-outline" title="شروط الاستخدام" onPress={() => router.push({ pathname: '/page/[id]', params: { id: PAGES.terms, title: 'شروط الاستخدام' } })} />
           <Row icon="return-down-back-outline" title="سياسة الاسترجاع" onPress={() => router.push({ pathname: '/page/[id]', params: { id: PAGES.refund, title: 'سياسة الاسترجاع' } })} />
         </Card>

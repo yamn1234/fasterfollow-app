@@ -36,6 +36,7 @@ function Root() {
         <Stack.Screen name="orders/index" options={{ title: 'طلباتي' }} />
         <Stack.Screen name="orders/[id]" options={{ title: 'تفاصيل الطلب' }} />
         <Stack.Screen name="delete-account" options={{ title: 'حذف الحساب' }} />
+        <Stack.Screen name="privacy" options={{ title: 'سياسة الخصوصية' }} />
       </Stack>
     </>
   );
