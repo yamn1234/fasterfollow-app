@@ -369,7 +369,7 @@
                                             "selected" : false
                                           }, {
                                             "attributes" : {
-                                              "accessibilityText" : "7 ر.س",
+                                              "accessibilityText" : "9 ر.س",
                                               "bounds" : "[365,558][424,599]",
                                               "enabled" : "true",
                                               "focused" : "false",
@@ -378,7 +378,7 @@
                                             },
                                             "children" : [ {
                                               "attributes" : {
-                                                "accessibilityText" : "7 ر.س",
+                                                "accessibilityText" : "9 ر.س",
                                                 "bounds" : "[365,558][424,599]",
                                                 "enabled" : "true",
                                                 "focused" : "false",
@@ -435,7 +435,7 @@
                                             "selected" : false
                                           }, {
                                             "attributes" : {
-                                              "accessibilityText" : ", 500 لايك تنفيذ فوري, 7 ر.س",
+                                              "accessibilityText" : ", 500 لايك تنفيذ فوري, 9 ر.س",
                                               "value" : "radio button, unchecked",
                                               "text" : "radio button, unchecked",
                                               "resource-id" : "opt-518915100-339920966",
@@ -483,7 +483,7 @@
                                             "selected" : false
                                           }, {
                                             "attributes" : {
-                                              "accessibilityText" : ", 5000 لايك تنفيذ فوري, 49 ر.س",
+                                              "accessibilityText" : ", 5000 لايك تنفيذ فوري, 55 ر.س",
                                               "value" : "radio button, unchecked",
                                               "text" : "radio button, unchecked",
                                               "resource-id" : "opt-518915100-231806273",
@@ -499,7 +499,7 @@
                                             "selected" : false
                                           }, {
                                             "attributes" : {
-                                              "accessibilityText" : ", 10000 لايك تنفيذ فوري, 89 ر.س",
+                                              "accessibilityText" : ", 10000 لايك تنفيذ فوري, 109 ر.س",
                                               "value" : "radio button, unchecked",
                                               "text" : "radio button, unchecked",
                                               "resource-id" : "opt-518915100-916800905",
@@ -688,7 +688,7 @@
                                     "selected" : false
                                   }, {
                                     "attributes" : {
-                                      "accessibilityText" : "7 ر.س",
+                                      "accessibilityText" : "9 ر.س",
                                       "bounds" : "[350,888][428,922]",
                                       "enabled" : "true",
                                       "focused" : "false",
@@ -697,7 +697,7 @@
                                     },
                                     "children" : [ {
                                       "attributes" : {
-                                        "accessibilityText" : "7 ر.س",
+                                        "accessibilityText" : "9 ر.س",
                                         "bounds" : "[350,888][428,922]",
                                         "enabled" : "true",
                                         "focused" : "false",
@@ -864,7 +864,7 @@
           },
           "children" : [ {
             "attributes" : {
-              "accessibilityText" : "2:30 PM",
+              "accessibilityText" : "1:39 PM",
               "bounds" : "[64,22][103,43]",
               "enabled" : "true",
               "focused" : "false",

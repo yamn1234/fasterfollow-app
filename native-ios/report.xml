@@ -1,8 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <testsuites>
-  <testsuite name="Test Suite" device="iPhone 17 Pro Max - iOS 26.5 - 53F06185-FD9D-4901-B900-E241B9D45EB6" tests="1" failures="1" time="159.694" timestamp="2026-12-09T14:27:57">
-    <testcase id="flow-ios" name="flow-ios" classname="flow-ios" file="native/e2e/flow-ios.yaml" time="159.519" timestamp="2026-12-09T14:27:57" status="ERROR">
-      <failure>Assertion is false: id: opt-518915100-1714411335 is visible</failure>
-    </testcase>
+  <testsuite name="Test Suite" device="iPhone 17 Pro Max - iOS 26.5 - F3A058CD-8CF0-4931-8843-878665A783D7" tests="1" failures="0" time="356.956" timestamp="2026-12-10T13:38:26">
+    <testcase id="flow-ios" name="flow-ios" classname="flow-ios" file="native/e2e/flow-ios.yaml" time="356.844" timestamp="2026-12-10T13:38:26" status="SUCCESS"/>
   </testsuite>
 </testsuites>
