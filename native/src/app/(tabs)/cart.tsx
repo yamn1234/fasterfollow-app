@@ -50,6 +50,10 @@ export default function CartScreen() {
       if (st.next_step?.to === 'checkout' && st.next_step.url) {
         router.push({ pathname: '/checkout', params: { url: st.next_step.url } });
       } else if (st.next_step?.to === 'login') {
+        if (api.isDemo()) {
+          Alert.alert('حساب المراجعة', 'هذا حساب تجريبي للمراجعة، والدفع الفعلي يحتاج حساب عميل حقيقي. باقي التطبيق يشتغل كامل بهذا الحساب.');
+          return;
+        }
         router.push({ pathname: '/login', params: { then: 'checkout' } });
       } else {
         await reload();

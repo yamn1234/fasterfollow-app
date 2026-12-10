@@ -172,7 +172,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     if (!ready) return;
     (async () => {
       const saved = await secureGet('ff_cart').catch(() => null);
-      if (loggedIn) {
+      if (loggedIn && !api.isDemo()) {
         try {
           if (saved) await api.request(`cart/${saved}/assign?merge=1`, { method: 'POST' }).catch(() => {});
           const id = await api.latestCart();

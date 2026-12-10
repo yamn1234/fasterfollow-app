@@ -1,4 +1,5 @@
-import { API, STORE_ID } from './config';
+import { API, REVIEW_CODE, REVIEW_EMAIL, STORE_ID } from './config';
+import { demoResponse, DEMO_TOKEN } from './demo';
 import { cached, prefetch } from './cache';
 
 /** Salla storefront API client (the same public API the store website uses). */
@@ -28,6 +29,11 @@ export function setToken(t: string | null) {
 export function getToken() {
   return token;
 }
+/** حساب المراجعة التجريبي (Apple/Google): ما يرسل أي توكن للمتجر وردوده محلية. */
+export function isDemo() {
+  return token === DEMO_TOKEN;
+}
+const isReviewEmail = (e?: string) => String(e || '').trim().toLowerCase() === REVIEW_EMAIL;
 export function setUnauthorizedHandler(fn: () => void) {
   onUnauthorized = fn;
 }
@@ -38,6 +44,10 @@ type ReqOpts = { method?: string; form?: Body; json?: any; auth?: boolean; timeo
 
 /** Reads (GET) retry twice on network drops, rate limits and server errors; writes never repeat. */
 export async function request<T = any>(path: string, opts: ReqOpts = {}): Promise<T> {
+  if (isDemo()) {
+    const d = demoResponse(path, (opts.method ?? 'GET').toUpperCase(), opts.form);
+    if (d !== undefined) return d as T;
+  }
   const isGet = (opts.method ?? 'GET').toUpperCase() === 'GET';
   for (let attempt = 0; ; attempt++) {
     try {
@@ -57,7 +67,7 @@ async function requestOnce<T = any>(path: string, opts: ReqOpts): Promise<T> {
     'Accept-Language': 'ar',
     currency: 'SAR',
   };
-  if (token) headers.Authorization = `Bearer ${token}`;
+  if (token && !isDemo()) headers.Authorization = `Bearer ${token}`;
   let body: any;
   if (opts.form) {
     const fd = new FormData();
@@ -96,7 +106,7 @@ async function requestOnce<T = any>(path: string, opts: ReqOpts): Promise<T> {
     const fields = err.fields as Record<string, string[]> | undefined;
     const first = fields ? Object.values(fields)[0]?.[0] : undefined;
     if (res.status === 401 || err.code === 'token_not_provided' || err.code === 'Unauthorized') {
-      if (token && onUnauthorized) onUnauthorized();
+      if (token && !isDemo() && onUnauthorized) onUnauthorized();
     }
     throw new ApiError(first || err.message || 'صار خطأ، جرّب مرة ثانية', res.status, fields, err.code);
   }
@@ -251,11 +261,16 @@ export async function cartStatus(cartId: string): Promise<{ active: boolean; nex
 /* ---------------- auth ---------------- */
 export type LoginType = 'email' | 'mobile';
 export async function sendCode(type: LoginType, value: { email?: string; phone?: string; country_code?: string }) {
+  if (type === 'email' && isReviewEmail(value.email)) return { success: true, data: { message: 'review' } };
   const form: Body = type === 'email' ? { email: value.email } : { phone: value.phone, country_code: value.country_code };
   return request(`auth/${type}/send_verification`, { method: 'POST', form });
 }
 
 export async function verifyCode(type: LoginType, value: { email?: string; phone?: string; country_code?: string }, code: string) {
+  if (type === 'email' && isReviewEmail(value.email)) {
+    if (code.trim() !== REVIEW_CODE) throw new ApiError('رمز التحقق غير صحيح', 422);
+    return { success: true, case: 'authenticated', token: DEMO_TOKEN };
+  }
   const form: Body = { code, ...(type === 'email' ? { email: value.email } : { phone: value.phone, country_code: value.country_code }) };
   return request<any>(`auth/${type}/verify`, { method: 'POST', form });
 }
