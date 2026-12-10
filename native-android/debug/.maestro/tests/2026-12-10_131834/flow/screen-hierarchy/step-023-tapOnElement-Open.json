@@ -377,7 +377,7 @@
                                   "selected" : false
                                 }, {
                                   "attributes" : {
-                                    "text" : "7 ر.س",
+                                    "text" : "9 ر.س",
                                     "ignoreBoundsFiltering" : "false",
                                     "clickable" : "false",
                                     "bounds" : "[882,1383][1038,1492]",
@@ -433,7 +433,7 @@
                                   "selected" : false
                                 }, {
                                   "attributes" : {
-                                    "accessibilityText" : ", 500 لايك تنفيذ فوري, 7 ر.س",
+                                    "accessibilityText" : ", 500 لايك تنفيذ فوري, 9 ر.س",
                                     "ignoreBoundsFiltering" : "false",
                                     "resource-id" : "opt-518915100-339920966",
                                     "clickable" : "true",
@@ -486,7 +486,7 @@
                                     "selected" : false
                                   }, {
                                     "attributes" : {
-                                      "text" : "7 ر.س",
+                                      "text" : "9 ر.س",
                                       "ignoreBoundsFiltering" : "false",
                                       "clickable" : "false",
                                       "bounds" : "[115,1693][220,1768]",
@@ -667,7 +667,7 @@
                                   "selected" : false
                                 }, {
                                   "attributes" : {
-                                    "accessibilityText" : ", 5000 لايك تنفيذ فوري, 49 ر.س",
+                                    "accessibilityText" : ", 5000 لايك تنفيذ فوري, 55 ر.س",
                                     "ignoreBoundsFiltering" : "false",
                                     "resource-id" : "opt-518915100-231806273",
                                     "clickable" : "true",
@@ -720,7 +720,7 @@
                                     "selected" : false
                                   }, {
                                     "attributes" : {
-                                      "text" : "49 ر.س",
+                                      "text" : "55 ر.س",
                                       "ignoreBoundsFiltering" : "false",
                                       "clickable" : "false",
                                       "bounds" : "[115,2209][243,2284]",
@@ -745,7 +745,7 @@
                                   "selected" : false
                                 }, {
                                   "attributes" : {
-                                    "accessibilityText" : ", 10000 لايك تنفيذ فوري, 89 ر.س",
+                                    "accessibilityText" : ", 10000 لايك تنفيذ فوري, 109 ر.س",
                                     "ignoreBoundsFiltering" : "false",
                                     "resource-id" : "opt-518915100-916800905",
                                     "clickable" : "true",
@@ -782,7 +782,7 @@
                                       "text" : "10000 لايك تنفيذ فوري",
                                       "ignoreBoundsFiltering" : "false",
                                       "clickable" : "false",
-                                      "bounds" : "[269,2382][886,2400]",
+                                      "bounds" : "[291,2382][886,2400]",
                                       "enabled" : "true",
                                       "focused" : "false",
                                       "checked" : "false",
@@ -798,10 +798,10 @@
                                     "selected" : false
                                   }, {
                                     "attributes" : {
-                                      "text" : "89 ر.س",
+                                      "text" : "109 ر.س",
                                       "ignoreBoundsFiltering" : "false",
                                       "clickable" : "false",
-                                      "bounds" : "[115,2382][243,2400]",
+                                      "bounds" : "[115,2382][265,2400]",
                                       "enabled" : "true",
                                       "focused" : "false",
                                       "checked" : "false",
@@ -872,7 +872,7 @@
                               "selected" : false
                             }, {
                               "attributes" : {
-                                "text" : "7 ر.س",
+                                "text" : "9 ر.س",
                                 "ignoreBoundsFiltering" : "false",
                                 "clickable" : "false",
                                 "bounds" : "[844,2247][1050,2337]",
@@ -1178,8 +1178,8 @@
                   },
                   "children" : [ {
                     "attributes" : {
-                      "text" : "2:02",
-                      "accessibilityText" : "2:02 PM",
+                      "text" : "1:19",
+                      "accessibilityText" : "1:19 PM",
                       "ignoreBoundsFiltering" : "false",
                       "resource-id" : "com.android.systemui:id/clock",
                       "clickable" : "false",
@@ -1312,7 +1312,7 @@
                   "ignoreBoundsFiltering" : "false",
                   "resource-id" : "com.android.systemui:id/status_bar_end_side_content",
                   "clickable" : "false",
-                  "bounds" : "[876,1][1016,136]",
+                  "bounds" : "[857,1][1016,136]",
                   "enabled" : "true",
                   "focused" : "false",
                   "checked" : "false",
@@ -1326,7 +1326,7 @@
                     "ignoreBoundsFiltering" : "false",
                     "resource-id" : "com.android.systemui:id/system_icons",
                     "clickable" : "false",
-                    "bounds" : "[876,39][1016,97]",
+                    "bounds" : "[857,39][1016,97]",
                     "enabled" : "true",
                     "focused" : "false",
                     "checked" : "false",
@@ -1340,7 +1340,7 @@
                       "ignoreBoundsFiltering" : "false",
                       "resource-id" : "com.android.systemui:id/statusIcons",
                       "clickable" : "false",
-                      "bounds" : "[884,39][985,97]",
+                      "bounds" : "[865,39][985,97]",
                       "enabled" : "true",
                       "focused" : "false",
                       "checked" : "false",
@@ -1351,24 +1351,25 @@
                     },
                     "children" : [ {
                       "attributes" : {
+                        "accessibilityText" : "Phone three bars.",
                         "ignoreBoundsFiltering" : "false",
-                        "resource-id" : "com.android.systemui:id/wifi_combo",
+                        "resource-id" : "com.android.systemui:id/mobile_combo",
                         "clickable" : "false",
-                        "bounds" : "[884,39][930,97]",
+                        "bounds" : "[865,39][969,97]",
                         "enabled" : "true",
                         "focused" : "false",
                         "checked" : "false",
                         "scrollable" : "false",
                         "selected" : "false",
                         "class" : "android.widget.FrameLayout",
-                        "important-for-accessibility" : "false"
+                        "important-for-accessibility" : "true"
                       },
                       "children" : [ {
                         "attributes" : {
                           "ignoreBoundsFiltering" : "false",
-                          "resource-id" : "com.android.systemui:id/wifi_group",
+                          "resource-id" : "com.android.systemui:id/mobile_group",
                           "clickable" : "false",
-                          "bounds" : "[891,39][930,97]",
+                          "bounds" : "[865,39][969,97]",
                           "enabled" : "true",
                           "focused" : "false",
                           "checked" : "false",
@@ -1380,9 +1381,9 @@
                         "children" : [ {
                           "attributes" : {
                             "ignoreBoundsFiltering" : "false",
-                            "resource-id" : "com.android.systemui:id/wifi_combo",
+                            "resource-id" : "com.android.systemui:id/mobile_type_container",
                             "clickable" : "false",
-                            "bounds" : "[891,48][930,87]",
+                            "bounds" : "[872,44][927,91]",
                             "enabled" : "true",
                             "focused" : "false",
                             "checked" : "false",
@@ -1393,11 +1394,11 @@
                           },
                           "children" : [ {
                             "attributes" : {
-                              "accessibilityText" : "Wifi signal full.",
+                              "accessibilityText" : "3G",
                               "ignoreBoundsFiltering" : "false",
-                              "resource-id" : "com.android.systemui:id/wifi_signal",
+                              "resource-id" : "com.android.systemui:id/mobile_type",
                               "clickable" : "false",
-                              "bounds" : "[891,48][930,87]",
+                              "bounds" : "[872,46][927,88]",
                               "enabled" : "true",
                               "focused" : "false",
                               "checked" : "false",
@@ -1417,48 +1418,7 @@
                           "focused" : false,
                           "checked" : false,
                           "selected" : false
-                        } ],
-                        "clickable" : false,
-                        "enabled" : true,
-                        "focused" : false,
-                        "checked" : false,
-                        "selected" : false
-                      } ],
-                      "clickable" : false,
-                      "enabled" : true,
-                      "focused" : false,
-                      "checked" : false,
-                      "selected" : false
-                    }, {
-                      "attributes" : {
-                        "accessibilityText" : "Phone signal full.",
-                        "ignoreBoundsFiltering" : "false",
-                        "resource-id" : "com.android.systemui:id/mobile_combo",
-                        "clickable" : "false",
-                        "bounds" : "[930,39][969,97]",
-                        "enabled" : "true",
-                        "focused" : "false",
-                        "checked" : "false",
-                        "scrollable" : "false",
-                        "selected" : "false",
-                        "class" : "android.widget.FrameLayout",
-                        "important-for-accessibility" : "true"
-                      },
-                      "children" : [ {
-                        "attributes" : {
-                          "ignoreBoundsFiltering" : "false",
-                          "resource-id" : "com.android.systemui:id/mobile_group",
-                          "clickable" : "false",
-                          "bounds" : "[930,39][969,97]",
-                          "enabled" : "true",
-                          "focused" : "false",
-                          "checked" : "false",
-                          "scrollable" : "false",
-                          "selected" : "false",
-                          "class" : "android.widget.LinearLayout",
-                          "important-for-accessibility" : "false"
-                        },
-                        "children" : [ {
+                        }, {
                           "attributes" : {
                             "ignoreBoundsFiltering" : "false",
                             "clickable" : "false",

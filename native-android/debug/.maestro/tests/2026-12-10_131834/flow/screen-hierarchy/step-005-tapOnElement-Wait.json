@@ -1347,145 +1347,263 @@
                                               "attributes" : {
                                                 "ignoreBoundsFiltering" : "false",
                                                 "clickable" : "false",
-                                                "bounds" : "[493,1875][589,1971]",
+                                                "bounds" : "[42,1770][1038,2208]",
                                                 "enabled" : "true",
                                                 "focused" : "false",
                                                 "checked" : "false",
-                                                "scrollable" : "false",
+                                                "scrollable" : "true",
                                                 "selected" : "false",
-                                                "class" : "android.widget.FrameLayout",
-                                                "important-for-accessibility" : "false"
+                                                "class" : "android.widget.HorizontalScrollView",
+                                                "important-for-accessibility" : "true"
                                               },
                                               "children" : [ {
                                                 "attributes" : {
                                                   "ignoreBoundsFiltering" : "false",
                                                   "clickable" : "false",
-                                                  "bounds" : "[493,1875][589,1971]",
+                                                  "bounds" : "[42,1770][1038,2208]",
                                                   "enabled" : "true",
                                                   "focused" : "false",
                                                   "checked" : "false",
                                                   "scrollable" : "false",
                                                   "selected" : "false",
-                                                  "class" : "android.widget.ProgressBar",
-                                                  "important-for-accessibility" : "true"
+                                                  "class" : "android.view.ViewGroup",
+                                                  "important-for-accessibility" : "false"
                                                 },
+                                                "children" : [ {
+                                                  "attributes" : {
+                                                    "accessibilityText" : "زيادة نقاط سكور سناب شات | تنفيذ آلي بدون حظر، 1 ر.س",
+                                                    "ignoreBoundsFiltering" : "false",
+                                                    "clickable" : "true",
+                                                    "bounds" : "[619,1770][1038,2208]",
+                                                    "enabled" : "true",
+                                                    "focused" : "false",
+                                                    "checked" : "false",
+                                                    "scrollable" : "false",
+                                                    "selected" : "false",
+                                                    "class" : "android.widget.Button",
+                                                    "important-for-accessibility" : "true"
+                                                  },
+                                                  "children" : [ {
+                                                    "attributes" : {
+                                                      "ignoreBoundsFiltering" : "false",
+                                                      "clickable" : "false",
+                                                      "bounds" : "[620,1771][1037,2188]",
+                                                      "enabled" : "true",
+                                                      "focused" : "false",
+                                                      "checked" : "false",
+                                                      "scrollable" : "false",
+                                                      "selected" : "false",
+                                                      "class" : "android.widget.LinearLayout",
+                                                      "important-for-accessibility" : "false"
+                                                    },
+                                                    "children" : [ {
+                                                      "attributes" : {
+                                                        "ignoreBoundsFiltering" : "false",
+                                                        "clickable" : "false",
+                                                        "bounds" : "[620,1771][1037,2188]",
+                                                        "enabled" : "true",
+                                                        "focused" : "false",
+                                                        "checked" : "false",
+                                                        "scrollable" : "false",
+                                                        "selected" : "false",
+                                                        "class" : "android.widget.FrameLayout",
+                                                        "important-for-accessibility" : "false"
+                                                      },
+                                                      "children" : [ {
+                                                        "attributes" : {
+                                                          "ignoreBoundsFiltering" : "false",
+                                                          "clickable" : "false",
+                                                          "bounds" : "[620,1771][1037,2188]",
+                                                          "enabled" : "true",
+                                                          "focused" : "false",
+                                                          "checked" : "false",
+                                                          "scrollable" : "false",
+                                                          "selected" : "false",
+                                                          "class" : "android.widget.ImageView",
+                                                          "important-for-accessibility" : "false"
+                                                        },
+                                                        "clickable" : false,
+                                                        "enabled" : true,
+                                                        "focused" : false,
+                                                        "checked" : false,
+                                                        "selected" : false
+                                                      } ],
+                                                      "clickable" : false,
+                                                      "enabled" : true,
+                                                      "focused" : false,
+                                                      "checked" : false,
+                                                      "selected" : false
+                                                    } ],
+                                                    "clickable" : false,
+                                                    "enabled" : true,
+                                                    "focused" : false,
+                                                    "checked" : false,
+                                                    "selected" : false
+                                                  } ],
+                                                  "clickable" : true,
+                                                  "enabled" : true,
+                                                  "focused" : false,
+                                                  "checked" : false,
+                                                  "selected" : false
+                                                }, {
+                                                  "attributes" : {
+                                                    "accessibilityText" : "زيادة متابعين تيك توك عرب ( دعم حقيقي - اشخاص حقيقيين )، 45 ر.س",
+                                                    "ignoreBoundsFiltering" : "false",
+                                                    "clickable" : "true",
+                                                    "bounds" : "[168,1770][587,2208]",
+                                                    "enabled" : "true",
+                                                    "focused" : "false",
+                                                    "checked" : "false",
+                                                    "scrollable" : "false",
+                                                    "selected" : "false",
+                                                    "class" : "android.widget.Button",
+                                                    "important-for-accessibility" : "true"
+                                                  },
+                                                  "children" : [ {
+                                                    "attributes" : {
+                                                      "ignoreBoundsFiltering" : "false",
+                                                      "clickable" : "false",
+                                                      "bounds" : "[169,1771][586,2188]",
+                                                      "enabled" : "true",
+                                                      "focused" : "false",
+                                                      "checked" : "false",
+                                                      "scrollable" : "false",
+                                                      "selected" : "false",
+                                                      "class" : "android.widget.LinearLayout",
+                                                      "important-for-accessibility" : "false"
+                                                    },
+                                                    "children" : [ {
+                                                      "attributes" : {
+                                                        "ignoreBoundsFiltering" : "false",
+                                                        "clickable" : "false",
+                                                        "bounds" : "[169,1771][586,2188]",
+                                                        "enabled" : "true",
+                                                        "focused" : "false",
+                                                        "checked" : "false",
+                                                        "scrollable" : "false",
+                                                        "selected" : "false",
+                                                        "class" : "android.widget.FrameLayout",
+                                                        "important-for-accessibility" : "false"
+                                                      },
+                                                      "children" : [ {
+                                                        "attributes" : {
+                                                          "ignoreBoundsFiltering" : "false",
+                                                          "clickable" : "false",
+                                                          "bounds" : "[169,1771][586,2188]",
+                                                          "enabled" : "true",
+                                                          "focused" : "false",
+                                                          "checked" : "false",
+                                                          "scrollable" : "false",
+                                                          "selected" : "false",
+                                                          "class" : "android.widget.ImageView",
+                                                          "important-for-accessibility" : "false"
+                                                        },
+                                                        "clickable" : false,
+                                                        "enabled" : true,
+                                                        "focused" : false,
+                                                        "checked" : false,
+                                                        "selected" : false
+                                                      } ],
+                                                      "clickable" : false,
+                                                      "enabled" : true,
+                                                      "focused" : false,
+                                                      "checked" : false,
+                                                      "selected" : false
+                                                    } ],
+                                                    "clickable" : false,
+                                                    "enabled" : true,
+                                                    "focused" : false,
+                                                    "checked" : false,
+                                                    "selected" : false
+                                                  } ],
+                                                  "clickable" : true,
+                                                  "enabled" : true,
+                                                  "focused" : false,
+                                                  "checked" : false,
+                                                  "selected" : false
+                                                }, {
+                                                  "attributes" : {
+                                                    "accessibilityText" : "بكج اكسبلور تيك توك - تنفيذ فوري، 4.99 ر.س",
+                                                    "ignoreBoundsFiltering" : "false",
+                                                    "clickable" : "true",
+                                                    "bounds" : "[42,1770][136,2208]",
+                                                    "enabled" : "true",
+                                                    "focused" : "false",
+                                                    "checked" : "false",
+                                                    "scrollable" : "false",
+                                                    "selected" : "false",
+                                                    "class" : "android.widget.Button",
+                                                    "important-for-accessibility" : "true"
+                                                  },
+                                                  "children" : [ {
+                                                    "attributes" : {
+                                                      "ignoreBoundsFiltering" : "false",
+                                                      "clickable" : "false",
+                                                      "bounds" : "[42,1771][135,2188]",
+                                                      "enabled" : "true",
+                                                      "focused" : "false",
+                                                      "checked" : "false",
+                                                      "scrollable" : "false",
+                                                      "selected" : "false",
+                                                      "class" : "android.widget.LinearLayout",
+                                                      "important-for-accessibility" : "false"
+                                                    },
+                                                    "children" : [ {
+                                                      "attributes" : {
+                                                        "ignoreBoundsFiltering" : "false",
+                                                        "clickable" : "false",
+                                                        "bounds" : "[42,1771][135,2188]",
+                                                        "enabled" : "true",
+                                                        "focused" : "false",
+                                                        "checked" : "false",
+                                                        "scrollable" : "false",
+                                                        "selected" : "false",
+                                                        "class" : "android.widget.FrameLayout",
+                                                        "important-for-accessibility" : "false"
+                                                      },
+                                                      "children" : [ {
+                                                        "attributes" : {
+                                                          "ignoreBoundsFiltering" : "false",
+                                                          "clickable" : "false",
+                                                          "bounds" : "[42,1771][135,2188]",
+                                                          "enabled" : "true",
+                                                          "focused" : "false",
+                                                          "checked" : "false",
+                                                          "scrollable" : "false",
+                                                          "selected" : "false",
+                                                          "class" : "android.widget.ImageView",
+                                                          "important-for-accessibility" : "false"
+                                                        },
+                                                        "clickable" : false,
+                                                        "enabled" : true,
+                                                        "focused" : false,
+                                                        "checked" : false,
+                                                        "selected" : false
+                                                      } ],
+                                                      "clickable" : false,
+                                                      "enabled" : true,
+                                                      "focused" : false,
+                                                      "checked" : false,
+                                                      "selected" : false
+                                                    } ],
+                                                    "clickable" : false,
+                                                    "enabled" : true,
+                                                    "focused" : false,
+                                                    "checked" : false,
+                                                    "selected" : false
+                                                  } ],
+                                                  "clickable" : true,
+                                                  "enabled" : true,
+                                                  "focused" : false,
+                                                  "checked" : false,
+                                                  "selected" : false
+                                                } ],
                                                 "clickable" : false,
                                                 "enabled" : true,
                                                 "focused" : false,
                                                 "checked" : false,
                                                 "selected" : false
                                               } ],
-                                              "clickable" : false,
-                                              "enabled" : true,
-                                              "focused" : false,
-                                              "checked" : false,
-                                              "selected" : false
-                                            }, {
-                                              "attributes" : {
-                                                "ignoreBoundsFiltering" : "false",
-                                                "clickable" : "false",
-                                                "bounds" : "[724,2137][1038,2208]",
-                                                "enabled" : "true",
-                                                "focused" : "false",
-                                                "checked" : "false",
-                                                "scrollable" : "false",
-                                                "selected" : "false",
-                                                "class" : "android.view.ViewGroup",
-                                                "important-for-accessibility" : "false"
-                                              },
-                                              "clickable" : false,
-                                              "enabled" : true,
-                                              "focused" : false,
-                                              "checked" : false,
-                                              "selected" : false
-                                            }, {
-                                              "attributes" : {
-                                                "text" : "",
-                                                "ignoreBoundsFiltering" : "false",
-                                                "clickable" : "false",
-                                                "bounds" : "[852,2171][910,2208]",
-                                                "enabled" : "true",
-                                                "focused" : "false",
-                                                "checked" : "false",
-                                                "scrollable" : "false",
-                                                "selected" : "false",
-                                                "class" : "android.widget.TextView",
-                                                "important-for-accessibility" : "true"
-                                              },
-                                              "clickable" : false,
-                                              "enabled" : true,
-                                              "focused" : false,
-                                              "checked" : false,
-                                              "selected" : false
-                                            }, {
-                                              "attributes" : {
-                                                "ignoreBoundsFiltering" : "false",
-                                                "clickable" : "false",
-                                                "bounds" : "[383,2137][697,2208]",
-                                                "enabled" : "true",
-                                                "focused" : "false",
-                                                "checked" : "false",
-                                                "scrollable" : "false",
-                                                "selected" : "false",
-                                                "class" : "android.view.ViewGroup",
-                                                "important-for-accessibility" : "false"
-                                              },
-                                              "clickable" : false,
-                                              "enabled" : true,
-                                              "focused" : false,
-                                              "checked" : false,
-                                              "selected" : false
-                                            }, {
-                                              "attributes" : {
-                                                "text" : "",
-                                                "ignoreBoundsFiltering" : "false",
-                                                "clickable" : "false",
-                                                "bounds" : "[511,2171][569,2208]",
-                                                "enabled" : "true",
-                                                "focused" : "false",
-                                                "checked" : "false",
-                                                "scrollable" : "false",
-                                                "selected" : "false",
-                                                "class" : "android.widget.TextView",
-                                                "important-for-accessibility" : "true"
-                                              },
-                                              "clickable" : false,
-                                              "enabled" : true,
-                                              "focused" : false,
-                                              "checked" : false,
-                                              "selected" : false
-                                            }, {
-                                              "attributes" : {
-                                                "ignoreBoundsFiltering" : "false",
-                                                "clickable" : "false",
-                                                "bounds" : "[42,2137][357,2208]",
-                                                "enabled" : "true",
-                                                "focused" : "false",
-                                                "checked" : "false",
-                                                "scrollable" : "false",
-                                                "selected" : "false",
-                                                "class" : "android.view.ViewGroup",
-                                                "important-for-accessibility" : "false"
-                                              },
-                                              "clickable" : false,
-                                              "enabled" : true,
-                                              "focused" : false,
-                                              "checked" : false,
-                                              "selected" : false
-                                            }, {
-                                              "attributes" : {
-                                                "text" : "",
-                                                "ignoreBoundsFiltering" : "false",
-                                                "clickable" : "false",
-                                                "bounds" : "[170,2171][228,2208]",
-                                                "enabled" : "true",
-                                                "focused" : "false",
-                                                "checked" : "false",
-                                                "scrollable" : "false",
-                                                "selected" : "false",
-                                                "class" : "android.widget.TextView",
-                                                "important-for-accessibility" : "true"
-                                              },
                                               "clickable" : false,
                                               "enabled" : true,
                                               "focused" : false,
@@ -2021,8 +2139,8 @@
                   },
                   "children" : [ {
                     "attributes" : {
-                      "text" : "2:01",
-                      "accessibilityText" : "2:01 PM",
+                      "text" : "1:18",
+                      "accessibilityText" : "1:18 PM",
                       "ignoreBoundsFiltering" : "false",
                       "resource-id" : "com.android.systemui:id/clock",
                       "clickable" : "false",
@@ -2155,7 +2273,7 @@
                   "ignoreBoundsFiltering" : "false",
                   "resource-id" : "com.android.systemui:id/status_bar_end_side_content",
                   "clickable" : "false",
-                  "bounds" : "[876,1][1016,136]",
+                  "bounds" : "[857,1][1016,136]",
                   "enabled" : "true",
                   "focused" : "false",
                   "checked" : "false",
@@ -2169,7 +2287,7 @@
                     "ignoreBoundsFiltering" : "false",
                     "resource-id" : "com.android.systemui:id/system_icons",
                     "clickable" : "false",
-                    "bounds" : "[876,39][1016,97]",
+                    "bounds" : "[857,39][1016,97]",
                     "enabled" : "true",
                     "focused" : "false",
                     "checked" : "false",
@@ -2183,7 +2301,7 @@
                       "ignoreBoundsFiltering" : "false",
                       "resource-id" : "com.android.systemui:id/statusIcons",
                       "clickable" : "false",
-                      "bounds" : "[884,39][985,97]",
+                      "bounds" : "[865,39][985,97]",
                       "enabled" : "true",
                       "focused" : "false",
                       "checked" : "false",
@@ -2194,24 +2312,25 @@
                     },
                     "children" : [ {
                       "attributes" : {
+                        "accessibilityText" : "Phone signal full.",
                         "ignoreBoundsFiltering" : "false",
-                        "resource-id" : "com.android.systemui:id/wifi_combo",
+                        "resource-id" : "com.android.systemui:id/mobile_combo",
                         "clickable" : "false",
-                        "bounds" : "[884,39][930,97]",
+                        "bounds" : "[865,39][969,97]",
                         "enabled" : "true",
                         "focused" : "false",
                         "checked" : "false",
                         "scrollable" : "false",
                         "selected" : "false",
                         "class" : "android.widget.FrameLayout",
-                        "important-for-accessibility" : "false"
+                        "important-for-accessibility" : "true"
                       },
                       "children" : [ {
                         "attributes" : {
                           "ignoreBoundsFiltering" : "false",
-                          "resource-id" : "com.android.systemui:id/wifi_group",
+                          "resource-id" : "com.android.systemui:id/mobile_group",
                           "clickable" : "false",
-                          "bounds" : "[891,39][930,97]",
+                          "bounds" : "[865,39][969,97]",
                           "enabled" : "true",
                           "focused" : "false",
                           "checked" : "false",
@@ -2223,9 +2342,9 @@
                         "children" : [ {
                           "attributes" : {
                             "ignoreBoundsFiltering" : "false",
-                            "resource-id" : "com.android.systemui:id/wifi_combo",
+                            "resource-id" : "com.android.systemui:id/mobile_type_container",
                             "clickable" : "false",
-                            "bounds" : "[891,48][930,87]",
+                            "bounds" : "[872,44][927,91]",
                             "enabled" : "true",
                             "focused" : "false",
                             "checked" : "false",
@@ -2236,11 +2355,11 @@
                           },
                           "children" : [ {
                             "attributes" : {
-                              "accessibilityText" : "Wifi signal full.",
+                              "accessibilityText" : "3G",
                               "ignoreBoundsFiltering" : "false",
-                              "resource-id" : "com.android.systemui:id/wifi_signal",
+                              "resource-id" : "com.android.systemui:id/mobile_type",
                               "clickable" : "false",
-                              "bounds" : "[891,48][930,87]",
+                              "bounds" : "[872,46][927,88]",
                               "enabled" : "true",
                               "focused" : "false",
                               "checked" : "false",
@@ -2260,48 +2379,7 @@
                           "focused" : false,
                           "checked" : false,
                           "selected" : false
-                        } ],
-                        "clickable" : false,
-                        "enabled" : true,
-                        "focused" : false,
-                        "checked" : false,
-                        "selected" : false
-                      } ],
-                      "clickable" : false,
-                      "enabled" : true,
-                      "focused" : false,
-                      "checked" : false,
-                      "selected" : false
-                    }, {
-                      "attributes" : {
-                        "accessibilityText" : "Phone three bars.",
-                        "ignoreBoundsFiltering" : "false",
-                        "resource-id" : "com.android.systemui:id/mobile_combo",
-                        "clickable" : "false",
-                        "bounds" : "[930,39][969,97]",
-                        "enabled" : "true",
-                        "focused" : "false",
-                        "checked" : "false",
-                        "scrollable" : "false",
-                        "selected" : "false",
-                        "class" : "android.widget.FrameLayout",
-                        "important-for-accessibility" : "true"
-                      },
-                      "children" : [ {
-                        "attributes" : {
-                          "ignoreBoundsFiltering" : "false",
-                          "resource-id" : "com.android.systemui:id/mobile_group",
-                          "clickable" : "false",
-                          "bounds" : "[930,39][969,97]",
-                          "enabled" : "true",
-                          "focused" : "false",
-                          "checked" : "false",
-                          "scrollable" : "false",
-                          "selected" : "false",
-                          "class" : "android.widget.LinearLayout",
-                          "important-for-accessibility" : "false"
-                        },
-                        "children" : [ {
+                        }, {
                           "attributes" : {
                             "ignoreBoundsFiltering" : "false",
                             "clickable" : "false",
